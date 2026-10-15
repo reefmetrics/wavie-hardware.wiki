@@ -5,7 +5,7 @@ Wavie has two lit areas, controlled separately.
 | Zone | Detail |
 |---|---|
 | The ring | 33 addressable RGB LEDs on a board at the base, behind a white diffuser |
-| The logo | The crescent on the front, with its own RGB backlight |
+| The logo | The crescent on the front, lit evenly from behind by a thin RGB backlight panel: one RGB LED in a diffusing acrylic panel, so the whole logo glows in one colour |
 
 ## What the lights are for
 
