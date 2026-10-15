@@ -1,12 +1,12 @@
 # Reagents
 
-**The reagents for Wavie have not been formulated yet.** This is the largest piece of work still ahead.
+**Reagent formulation for Wavie has started and is in development.** It is the largest piece of work still ahead.
 
 ## The plan
 
 - Six reagents cover five parameters: alkalinity, calcium, magnesium, nitrate and phosphate. Calcium and magnesium share a single hardness measurement.
 - The chemistry is being developed for Wavie's own photometer and its three wavelengths.
-- The Beta Kit ships with reagents in the box.
+- The Beta Kit ships with six reagent bottles. They sit beside Wavie in a tray; the tray design is not final.
 
 ## Where reagents come from
 

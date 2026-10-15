@@ -12,6 +12,8 @@ Wavie reads five probes. Four are included with the Beta Kit. The dissolved oxyg
 
 ## Temperature comes first
 
+The Beta Kit includes calibration fluids for the four probes, and the app walks you through calibrating each one.
+
 Temperature is read before anything else, because pH, salinity and dissolved oxygen all need it for correction. If the temperature probe is missing, the readings that depend on it are withheld.
 
 ## pH

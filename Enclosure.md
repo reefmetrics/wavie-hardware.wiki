@@ -28,4 +28,4 @@ The tubes for reagents, sample and waste leave at the side.
 
 ## Placement
 
-Wavie is small enough to stand in a sump cabinet or on a shelf near the tank. Reagent bottles sit outside the tower; the bottle design is not final.
+Wavie is small enough to stand in a sump cabinet or on a shelf near the tank. The six reagent bottles sit beside Wavie in a tray; the tray design is not final.
