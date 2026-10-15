@@ -20,7 +20,7 @@ In [`cad/`](https://github.com/reefmetrics/wavie-hardware/tree/main/cad), made i
 
 ## Circuit boards
 
-In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as [EasyEDA Pro](https://easyeda.com) projects (free). Each file holds the schematic and the board layout.
+In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as EasyEDA Pro projects (`.epro`). Each file holds the schematic, the board layout and the parts. Import it into [EasyEDA Pro](https://pro.easyeda.com) (free, in the browser) with File → Import → EasyEDA Pro, then export Gerbers, a BOM or anything else you need. KiCad can also import them.
 
 | Board | Folder |
 |---|---|
@@ -28,8 +28,6 @@ In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as [Ea
 | LED board | `led-board/` |
 | RGB ring board | `ring-board/` |
 | Logo backlight | `logo-board/` |
-
-Gerber, BOM and schematic PDF exports will be added for each released revision.
 
 ## What you may do with them
 
