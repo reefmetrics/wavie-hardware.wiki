@@ -1,6 +1,6 @@
 # Enclosure
 
-Wavie is a tower 184 mm tall and 88 mm square.
+Wavie is a tower 184 mm tall and 88 mm square. The full CAD is in the [design files](Design-files).
 
 ## Construction
 

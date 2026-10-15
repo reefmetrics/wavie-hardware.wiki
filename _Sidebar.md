@@ -18,4 +18,5 @@
 **Owning one**
 - [Beta Kit](Beta-Kit)
 - [Repair and parts](Repair-and-parts)
+- [Design files](Design-files)
 - [Licence](Licence)

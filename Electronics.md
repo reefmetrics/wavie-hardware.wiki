@@ -1,12 +1,13 @@
 # Electronics
 
-Wavie has three circuit boards and a sensor module.
+Wavie has four circuit boards and a sensor module. Their schematics and layouts are in the [design files](Design-files).
 
 | Board | What it does |
 |---|---|
 | Mainboard | Runs the instrument |
 | LED board | Carries the three photometer LEDs and their driver |
 | RGB board | Carries the 33 LEDs of the ring |
+| Logo backlight | Lights the crescent logo on the front |
 | Light sensor | A TSL2591 module facing the LED board across the cell |
 
 ## The mainboard
