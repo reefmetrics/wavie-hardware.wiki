@@ -12,7 +12,7 @@ Wavie is still in development. Where something here is a plan and not yet a fini
 
 - [Optics](Optics): the three-wavelength photometer
 - [Fluid path](Fluid-path): the pump, the rotary valve and the cell
-- [Electronics](Electronics): the four boards and what is on them
+- [Electronics](Electronics): the three boards and what is on them
 - [Probes](Probes): pH, ORP, salinity, temperature and dissolved oxygen
 - [Lighting](Lighting): the RGB ring and the logo
 - [Enclosure](Enclosure): the tower, its tiers and its connectors

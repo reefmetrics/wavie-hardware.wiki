@@ -9,8 +9,8 @@ In [`cad/`](https://github.com/reefmetrics/wavie-hardware/tree/main/cad), made i
 | Part | File |
 |---|---|
 | Frame assembly | `WavieFrame/wavieFrame.FCStd` |
-| Mainboard and RGB ring board, in 3D | `waviePCB/pcb.FCStd` |
-| RGB ring board outline | `rgbBoard/rgbboard.FCStd` |
+| Main board and RGB board, in 3D | `waviePCB/pcb.FCStd` |
+| RGB board outline | `rgbBoard/rgbboard.FCStd` |
 | Cell and holder | `cuvette/cuvette.FCStd` |
 | Peristaltic pump (NEMA 11) | `Nema11Pump/NEMA11Pump.FCStd` |
 | Rotary pinch valve | `rotaryPinchValve/rotaryvalvebody.FCStd` |
@@ -24,10 +24,9 @@ In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as Eas
 
 | Board | Folder |
 |---|---|
-| Mainboard (V0.1) | `mainboard/` |
-| LED board | `led-board/` |
-| RGB ring board | `ring-board/` |
-| Logo backlight | `logo-board/` |
+| Main board (V0.1) | `main-board/` |
+| LED array | `led-array/` |
+| RGB board | `rgb-board/` |
 
 ## What you may do with them
 

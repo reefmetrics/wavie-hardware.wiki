@@ -12,7 +12,7 @@ The frame holds three tiers:
 |---|---|
 | Top | The photometer and the pump |
 | Middle | The rotary valve, its motor and the home switch |
-| Base | The mainboard, then the RGB board, diffuser and base plate |
+| Base | The main board, then the RGB board, diffuser and base plate |
 
 Each tier's main assembly is a separate module held by screws, so one can be removed without disturbing the others.
 

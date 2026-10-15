@@ -4,7 +4,7 @@ The photometer is the part of Wavie that turns a colour into a number.
 
 ## Layout
 
-A clear cell, the cuvette, sits between two small boards. On one side is an LED board with three LEDs. On the other is a light sensor. The cell sits in a black printed holder that keeps stray light out.
+A clear cell, the cuvette, sits between two small boards. On one side is the LED array, a small board with three LEDs. On the other is a light sensor. The cell sits in a black printed holder that keeps stray light out.
 
 | Part | Detail |
 |---|---|

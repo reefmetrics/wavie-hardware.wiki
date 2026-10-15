@@ -1,6 +1,6 @@
 # Expansion
 
-Wavie's mainboard has a CAN bus, the same kind of network used in cars. It is there so that other ReefMetrics devices can connect to Wavie and act on what it measures.
+Wavie's main board has a CAN bus, the same kind of network used in cars. It is there so that other ReefMetrics devices can connect to Wavie and act on what it measures.
 
 Two devices are planned. Neither has a confirmed release date or price.
 
