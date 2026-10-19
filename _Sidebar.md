@@ -23,6 +23,7 @@
 **Owning one**
 - [Beta Kit](Beta-Kit)
 - [Parts and links](Parts-and-links)
+- [Design files](Design-files)
 - [Care and calibration](Care-and-calibration)
 - [Repair and parts](Repair-and-parts)
 - [Licence](Licence)

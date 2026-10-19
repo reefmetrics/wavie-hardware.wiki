@@ -2,11 +2,11 @@
 
 The photometer is the part of Wavie that turns a colour into a number.
 
-<img src="images/render-optics.jpg" alt="Render of the photometer, exploded: the cuvette cap at the top, the cuvette, the LED board on the left and the light sensor on the right with the beam between them, the stirrer fan below, and the black cuvette holder at the bottom" width="480">
+<img src="images/render-optics.jpg" alt="Render of the photometer, exploded: the cuvette cap at the top, the cuvette, the LED array on the left and the light sensor on the right with the beam between them, the stirrer fan below, and the black cuvette holder at the bottom" width="480">
 
 ## Layout
 
-A clear cell, the cuvette, sits between two small boards. On one side is the LED board with three LEDs; on the other, facing it, is the light sensor. The cuvette sits in a black printed holder, with a cap on top and the stirrer below.
+A clear cell, the cuvette, sits between two small boards. On one side is the LED array with three LEDs; on the other, facing it, is the light sensor. The cuvette sits in a black printed holder, with a cap on top and the stirrer below.
 
 | Part | Detail |
 |---|---|

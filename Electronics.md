@@ -4,20 +4,20 @@ Wavie has three circuit boards and a light sensor module.
 
 | Board | What it does |
 |---|---|
-| Mainboard | Runs the instrument: processor, motor drivers, probe inputs, power and connections |
-| LED board | Carries the three photometer LEDs and their constant-current driver |
+| Main board | Runs the instrument: processor, motor drivers, probe inputs, power and connections |
+| LED array | Carries the three photometer LEDs and their constant-current driver |
 | RGB board | Carries the addressable LEDs of the base ring |
-| Light sensor | A TSL2591 module facing the LED board across the cell |
+| Light sensor | A TSL2591 module facing the LED array across the cell |
 
-The boards are designed in the open; progress is in the [wavie-hardware](https://github.com/reefmetrics/wavie-hardware) repository.
+The boards are designed in the open. Their schematics and layouts are in the [design files](Design-files).
 
-## The mainboard
+## The main board
 
-<img src="images/render-mainboard.jpg" alt="Render of the mainboard with its rear connectors labelled: 24 V, CAN, temperature, pH, ORP, salinity and dissolved oxygen" width="640">
+<img src="images/render-mainboard.jpg" alt="Render of the main board with its rear connectors labelled: 24 V, CAN, temperature, pH, ORP, salinity and dissolved oxygen" width="640">
 
-<img src="images/photo-mainboard.jpg" alt="An earlier mainboard on the bench: the ESP32-S3 module, USB-C, the barrel power jack, the CAN connector, the 3.5 mm temperature jack, two motor drivers with heatsinks and four BNC probe sockets" width="640">
+<img src="images/photo-mainboard.jpg" alt="An earlier main board on the bench: the ESP32-S3 module, USB-C, the barrel power jack, the CAN connector, the 3.5 mm temperature jack, two motor drivers with heatsinks and four BNC probe sockets" width="640">
 
-*An earlier mainboard design. Its functions have been validated on the bench.*
+*An earlier main board design. Its functions have been validated on the bench.*
 
 | | |
 |---|---|
@@ -42,23 +42,23 @@ The boards are designed in the open; progress is in the [wavie-hardware](https:/
 
 ### Why the probe inputs are isolated
 
-A pH or ORP electrode produces a tiny voltage from a source with enormous resistance. Stray currents in the tank water from pumps, heaters or other probes easily swamp it. The pH, ORP and dissolved oxygen inputs each have their own galvanic isolation, with both data and power crossing an isolation barrier, so the probes cannot disturb each other or pick up noise through the mainboard. The pH and ORP inputs also use an amplifier that draws femtoamps from the electrode, so reading it does not load it.
+A pH or ORP electrode produces a tiny voltage from a source with enormous resistance. Stray currents in the tank water from pumps, heaters or other probes easily swamp it. The pH, ORP and dissolved oxygen inputs each have their own galvanic isolation, with both data and power crossing an isolation barrier, so the probes cannot disturb each other or pick up noise through the main board. The pH and ORP inputs also use an amplifier that draws femtoamps from the electrode, so reading it does not load it.
 
 ### Why salinity has its own oscillator
 
-A conductivity probe must be driven with alternating current; direct current would damage it. The mainboard generates that alternating signal itself, and the firmware checks the oscillator is running before it trusts a salinity reading. A stopped oscillator could otherwise produce a believable but wrong value.
+A conductivity probe must be driven with alternating current; direct current would damage it. The main board generates that alternating signal itself, and the firmware checks the oscillator is running before it trusts a salinity reading. A stopped oscillator could otherwise produce a believable but wrong value.
 
 ### Motors
 
 The two stepper drivers share one serial line to the processor. Over it the firmware sets each motor's current precisely and reads back the drivers' temperature warnings, so it can pause before anything overheats. Both motors run in full steps.
 
-## The LED board
+## The LED array
 
-The photometer's three LEDs (540, 615 and 880 nm) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the mainboard over I²C and passes the bus on to the light sensor. See [Optics](Optics).
+The photometer's three LEDs (540, 615 and 880 nm) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the main board over I²C and passes the bus on to the light sensor. See [Optics](Optics).
 
 ## The RGB board
 
-A ring of addressable RGB LEDs at the base of the tower, with a level shifter so the 3.3 V processor can drive the 5 V LEDs reliably. The crescent logo has its own RGB backlight, driven directly by the mainboard. See [Lighting](Lighting).
+A ring of addressable RGB LEDs at the base of the tower, with a level shifter so the 3.3 V processor can drive the 5 V LEDs reliably. The crescent logo has its own RGB backlight, driven directly by the main board. See [Lighting](Lighting).
 
 ## Firmware updates and recovery
 

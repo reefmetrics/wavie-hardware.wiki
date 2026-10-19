@@ -12,6 +12,8 @@ Wavie reads five probes. Four come with the Beta Kit. The dissolved oxygen probe
 | Temperature | Yes | 3.5 mm jack | DS18B20 digital probe |
 | Dissolved oxygen | Sold separately | BNC | Galvanic probe, isolated input |
 
+The Beta Kit includes calibration fluids for the four probes, and the app walks you through calibrating each one.
+
 The probe calibration routines are part of the firmware and app, which are still being built. This page describes how they are designed to work.
 
 ## Rules every probe follows
@@ -42,7 +44,7 @@ Same isolated front end as pH. ORP needs no temperature correction. It is calibr
 
 Wavie measures conductivity and converts it to salinity. The probe has a cell constant of 10, suited to the range seawater sits in.
 
-A conductivity probe must be driven with alternating current; direct current would damage it. Wavie generates that signal on the mainboard and checks the oscillator is running before trusting a reading. If it is not, salinity is refused rather than reported.
+A conductivity probe must be driven with alternating current; direct current would damage it. Wavie generates that signal on the main board and checks the oscillator is running before trusting a reading. If it is not, salinity is refused rather than reported.
 
 Conductivity is corrected for temperature, and salinity is calculated with the standard seawater formula (PSS-78).
 

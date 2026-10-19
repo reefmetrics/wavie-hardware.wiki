@@ -6,7 +6,7 @@ Wavie is an automated water tester for reef aquariums. It reads pH, ORP, salinit
 
 This wiki explains how Wavie works, part by part, in more detail than [the website](https://www.reef-metrics.com). It describes only what has been decided. Wavie is still in development, so where something is planned rather than built, the page says so, and anything still being worked out is left out until it is settled.
 
-<img src="images/render-exploded-full.jpg" alt="Wavie fully exploded: the photometer parts on the left, the frame with its tubing in the middle, the pump, the valve and its motor on the right, and the mainboard, RGB board, diffuser and base plate below" width="720">
+<img src="images/render-exploded-full.jpg" alt="Wavie fully exploded: the photometer parts on the left, the frame with its tubing in the middle, the pump, the valve and its motor on the right, and the main board, RGB board, diffuser and base plate below" width="720">
 
 ## Start here
 
@@ -17,7 +17,7 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 
 - [Fluid path](Fluid-path): the pump, the rotary valve, the manifold, the tubing and the cell, and why reagent cannot reach the tank
 - [Optics](Optics): the three-wavelength photometer
-- [Electronics](Electronics): the mainboard and the boards around it
+- [Electronics](Electronics): the main board and the boards around it
 - [Probes](Probes): pH, ORP, salinity, temperature and dissolved oxygen
 - [Lighting](Lighting): the RGB ring and the logo
 - [Enclosure](Enclosure): the tower, its tiers and its connections
@@ -37,6 +37,7 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 
 - [Beta Kit](Beta-Kit): what is in it and what to expect
 - [Parts and links](Parts-and-links): the components Wavie is built from
+- [Design files](Design-files): the CAD and the circuit boards
 - [Care and calibration](Care-and-calibration): what needs attention, and how often
 - [Repair and parts](Repair-and-parts)
 - [Licence](Licence): what you may and may not do with the designs

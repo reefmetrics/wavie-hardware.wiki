@@ -18,7 +18,7 @@ Wavie Power is a switched power strip for the equipment around a reef tank. It c
 | Processor | STM32G0 microcontroller |
 | Network | CAN bus, through an SN65HVD230 transceiver |
 | CAN ports | 6, each with its own resettable fuse on the 24 V line |
-| Low-voltage power | 24 V regulated on the board to 5 V and 3.3 V, the same arrangement as Wavie's mainboard |
+| Low-voltage power | 24 V regulated on the board to 5 V and 3.3 V, the same arrangement as Wavie's main board |
 | Indicators | Status LEDs, and a header for an addressable RGB light strip |
 | Service | Reset button and a programming header |
 

@@ -1,8 +1,8 @@
 # Enclosure
 
-Wavie is a tower 184 mm tall and 88 mm square.
+Wavie is a tower 184 mm tall and 88 mm square. The full CAD is in the [design files](Design-files).
 
-<img src="images/render-exploded-full.jpg" alt="Wavie fully exploded: the photometer parts on the left, the frame with its tubing in the middle, the pump, the valve and its motor on the right, and the mainboard, RGB board, diffuser and base plate below" width="720">
+<img src="images/render-exploded-full.jpg" alt="Wavie fully exploded: the photometer parts on the left, the frame with its tubing in the middle, the pump, the valve and its motor on the right, and the main board, RGB board, diffuser and base plate below" width="720">
 
 ## Construction
 
@@ -14,7 +14,7 @@ The frame holds three tiers:
 |---|---|
 | Top | The photometer and the pump |
 | Middle | The rotary valve, its motor and the home switch |
-| Base | The mainboard, then the RGB board, the diffuser and the base plate |
+| Base | The main board, then the RGB board, the diffuser and the base plate |
 
 Each tier's main assembly is a separate module held by screws, so one can come out without disturbing the others.
 

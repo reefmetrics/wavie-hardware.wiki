@@ -58,11 +58,11 @@ The printed chassis came together, and the first custom boards came back from th
 
 *The first assembled chassis, February 2026.*
 
-<img src="images/history-2026-03-board.jpg" alt="The first fabricated mainboard held in a hand" width="480">
+<img src="images/history-2026-03-board.jpg" alt="The first fabricated main board held in a hand" width="480">
 
-*The first fabricated mainboard, March 2026.*
+*The first fabricated main board, March 2026.*
 
-<img src="images/history-2026-03-power-on.jpg" alt="The mainboard powered on, with a green LED lit" width="480">
+<img src="images/history-2026-03-power-on.jpg" alt="The main board powered on, with a green LED lit" width="480">
 
 *First power-on.*
 
@@ -92,9 +92,9 @@ The printed chassis came together, and the first custom boards came back from th
 
 *The chassis assembled on the bench, April 2026.*
 
-<img src="images/photo-mainboard.jpg" alt="An earlier mainboard design with its four BNC probe sockets" width="480">
+<img src="images/photo-mainboard.jpg" alt="An earlier main board design with its four BNC probe sockets" width="480">
 
-*An earlier mainboard design, whose functions have been validated on the bench.*
+*An earlier main board design, whose functions have been validated on the bench.*
 
 ## Now
 

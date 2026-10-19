@@ -4,7 +4,7 @@ The software is still being built. This page covers what has been decided about 
 
 ## Firmware
 
-The firmware on the mainboard will:
+The firmware on the main board will:
 
 - run tests on a schedule you choose;
 - read the probes continuously;

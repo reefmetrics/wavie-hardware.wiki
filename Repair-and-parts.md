@@ -3,7 +3,7 @@
 Wavie is designed to be repaired by its owner.
 
 - The sleeve slides off, and the main assemblies are separate modules held by screws. See [Enclosure](Enclosure).
-- The hardware design files will be published in the [wavie-hardware](https://github.com/reefmetrics/wavie-hardware) repository when Beta Kits ship.
+- The hardware design files are published as they are made; see [Design files](Design-files).
 - ReefMetrics will sell replacement parts at cost.
 - If the firmware is ever damaged, it can be re-flashed over USB-C.
 - The bought-in components are listed on [Parts and links](Parts-and-links).

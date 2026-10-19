@@ -37,4 +37,4 @@ The main bought-in components in Wavie, with where to find them. Links go to the
 
 ## Boards
 
-The mainboard, LED board and RGB board are custom. Their design files will be published in the [wavie-hardware](https://github.com/reefmetrics/wavie-hardware) repository; see [Electronics](Electronics) for what is on them.
+The main board, LED array and RGB board are custom. Their schematics and layouts are in the [design files](Design-files); see [Electronics](Electronics) for what is on them.
