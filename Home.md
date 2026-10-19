@@ -1,8 +1,12 @@
 # The Wavie wiki
 
-Wavie is an automated water tester for reef aquariums. This wiki explains how it works, part by part, in more detail than [the website](https://www.reef-metrics.com).
+<img src="images/render-closed.jpg" alt="Wavie, closed, with its lit base ring and crescent logo" width="480">
 
-Wavie is still in development. Where something here is a plan and not yet a finished feature, the page says so.
+Wavie is an automated water tester for reef aquariums. It reads pH, ORP, salinity and temperature from probes in the tank, and measures alkalinity, calcium, magnesium, nitrate and phosphate by mixing a small sample with reagents and reading the colour that develops.
+
+This wiki explains how Wavie works, part by part, in more detail than [the website](https://www.reef-metrics.com). It describes only what has been decided. Wavie is still in development, so where something is planned rather than built, the page says so, and anything still being worked out is left out until it is settled.
+
+<img src="images/render-exploded.jpg" alt="Wavie taken apart: the frame, the pump and valve modules, the photometer and the boards in the base" width="640">
 
 ## Start here
 
@@ -10,21 +14,22 @@ Wavie is still in development. Where something here is a plan and not yet a fini
 
 ## The parts
 
+- [Fluid path](Fluid-path): the pump, the rotary valve, the manifold, the tubing and the cell, and why reagent cannot reach the tank
 - [Optics](Optics): the three-wavelength photometer
-- [Fluid path](Fluid-path): the pump, the rotary valve and the cell
-- [Electronics](Electronics): the mainboard and what is on it
+- [Electronics](Electronics): the mainboard and the boards around it
 - [Probes](Probes): pH, ORP, salinity, temperature and dissolved oxygen
 - [Lighting](Lighting): the RGB ring and the logo
-- [Enclosure](Enclosure): the tower, its tiers and its connectors
+- [Enclosure](Enclosure): the tower, its tiers and its connections
 
-## Software and the wider system
+## Chemistry and the wider system
 
+- [Reagents](Reagents): what they do, the subscription, and the launch offer
 - [Software and app](Software-and-app)
 - [Expansion](Expansion): the CAN bus, Wavie Dose and Wavie Power
-- [Reagents](Reagents)
 
 ## Owning one
 
 - [Beta Kit](Beta-Kit): what is in it and what to expect
+- [Parts and links](Parts-and-links): the components Wavie is built from
 - [Repair and parts](Repair-and-parts)
 - [Licence](Licence): what you may and may not do with the designs

@@ -17,7 +17,7 @@ You may not:
 
 ## Not covered
 
-Reagent formulations are not published and are not part of this licence.
+Reagent formulations are not published and are not part of this licence. If the project gains traction, we may publish them in future, under terms we would set out at the time. See [Reagents](Reagents).
 
 ## A note on the word "open"
 

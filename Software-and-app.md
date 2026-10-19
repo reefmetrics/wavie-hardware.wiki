@@ -1,6 +1,6 @@
 # Software and app
 
-The software is still being built. This page describes the plan.
+The software is still being built. This page covers what has been decided about how it will work; features are added here as they are finished.
 
 ## Firmware
 
@@ -9,8 +9,9 @@ The firmware on the mainboard will:
 - run tests on a schedule you choose;
 - read the probes continuously;
 - guide calibration of the pump, the photometer and each probe;
-- check itself at start-up and report faults clearly;
-- update over Wi-Fi, and fall back to the previous version if an update fails.
+- check the instrument at start-up, empty the cell and home the valve before accepting any command;
+- refuse any action that could overfill the cell or move liquid with the valve in an unknown position (see [Fluid path](Fluid-path#safety-rules-in-the-firmware));
+- update over Wi-Fi, and go back to the previous version if an update fails its checks.
 
 ## The ReefMetrics app
 
@@ -21,8 +22,12 @@ One app for the ReefMetrics ecosystem, planned for iOS, Android and the web:
 - test schedules;
 - calibration walkthroughs;
 - lighting controls;
-- reagent levels.
+- reagent and waste levels.
 
 ## Setup
 
-Planned: the app finds a new Wavie over Bluetooth and hands it your Wi-Fi details. After that, Wavie talks to the app over the internet.
+The app finds a new Wavie over Bluetooth and hands it your Wi-Fi details. After that, Wavie talks to the app over the internet.
+
+## Source
+
+The software is licensed under PolyForm Noncommercial 1.0.0.

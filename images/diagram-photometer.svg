@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text x="32" y="44" font-size="22" font-weight="700" fill="#0A1628">How the photometer reads a colour</text>
+  <text x="32" y="70" font-size="15" fill="#4a5a6a">One LED shines through the cell onto the light sensor. A coloured sample lets less light through.</text>
+
+  <!-- LED board -->
+  <rect x="70" y="120" width="40" height="170" rx="4" fill="#0A1628"/>
+  <circle cx="110" cy="160" r="9" fill="#5cc26a"/>
+  <circle cx="110" cy="205" r="9" fill="#f09a3e"/>
+  <circle cx="110" cy="250" r="9" fill="#8c4a4a"/>
+  <g font-size="13" fill="#0A1628">
+    <text x="20" y="164">540 nm</text>
+    <text x="20" y="209">615 nm</text>
+    <text x="20" y="254">880 nm</text>
+  </g>
+  <text x="90" y="318" font-size="14" font-weight="700" text-anchor="middle" fill="#0A1628">LED board</text>
+
+  <!-- beam -->
+  <rect x="122" y="196" width="230" height="18" fill="#f09a3e" opacity="0.85"/>
+  <rect x="412" y="200" width="250" height="10" fill="#f09a3e" opacity="0.45"/>
+
+  <!-- cell -->
+  <rect x="352" y="130" width="60" height="150" rx="4" fill="#eef7f8" stroke="#0A1628" stroke-width="2"/>
+  <rect x="354" y="160" width="56" height="118" fill="#7fc7c9" opacity="0.8"/>
+  <text x="382" y="306" font-size="14" font-weight="700" text-anchor="middle" fill="#0A1628">Cell</text>
+  <text x="382" y="324" font-size="13" text-anchor="middle" fill="#4a5a6a">sample + reagent</text>
+
+  <!-- sensor -->
+  <rect x="662" y="175" width="36" height="60" rx="4" fill="#0A1628"/>
+  <text x="680" y="262" font-size="14" font-weight="700" text-anchor="middle" fill="#0A1628">TSL2591</text>
+  <text x="680" y="280" font-size="13" text-anchor="middle" fill="#4a5a6a">light sensor</text>
+
+  <g font-size="15" fill="#0A1628">
+    <text x="730" y="150" font-weight="700">Three readings</text>
+    <text x="730" y="176">I dark: all LEDs off</text>
+    <text x="730" y="198">I₀: plain sample</text>
+    <text x="730" y="220">I: after the reagent</text>
+    <text x="730" y="262" font-weight="700">Absorbance</text>
+    <text x="730" y="288">A = −log₁₀ ( (I − I dark)</text>
+    <text x="790" y="310">÷ (I₀ − I dark) )</text>
+  </g>
+  <text x="32" y="372" font-size="14" fill="#4a5a6a">Only one LED is on at a time, so each reading belongs to one wavelength. The 880 nm reading uses the sensor's infrared channel.</text>
+</svg>

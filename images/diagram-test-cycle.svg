@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="300" fill="#ffffff"/>
+  <text x="32" y="44" font-size="22" font-weight="700" fill="#0A1628">One reagent test</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3AB7BF"/></marker>
+  </defs>
+  <g font-size="14" fill="#0A1628" text-anchor="middle">
+    <g>
+      <rect x="32" y="80" width="130" height="120" rx="10" fill="#eef7f8" stroke="#3AB7BF"/>
+      <text x="97" y="112" font-size="26" font-weight="700" fill="#1d8a92">1</text>
+      <text x="97" y="142" font-weight="700">Home</text>
+      <text x="97" y="164" font-size="12" fill="#4a5a6a">valve finds</text>
+      <text x="97" y="180" font-size="12" fill="#4a5a6a">its switch</text>
+    </g>
+    <g>
+      <rect x="187" y="80" width="130" height="120" rx="10" fill="#eef7f8" stroke="#3AB7BF"/>
+      <text x="252" y="112" font-size="26" font-weight="700" fill="#1d8a92">2</text>
+      <text x="252" y="142" font-weight="700">Draw sample</text>
+      <text x="252" y="164" font-size="12" fill="#4a5a6a">sample port,</text>
+      <text x="252" y="180" font-size="12" fill="#4a5a6a">pump fills cell</text>
+    </g>
+    <g>
+      <rect x="342" y="80" width="130" height="120" rx="10" fill="#eef7f8" stroke="#3AB7BF"/>
+      <text x="407" y="112" font-size="26" font-weight="700" fill="#1d8a92">3</text>
+      <text x="407" y="142" font-weight="700">Reference</text>
+      <text x="407" y="164" font-size="12" fill="#4a5a6a">read I₀ through</text>
+      <text x="407" y="180" font-size="12" fill="#4a5a6a">plain sample</text>
+    </g>
+    <g>
+      <rect x="497" y="80" width="130" height="120" rx="10" fill="#eef7f8" stroke="#3AB7BF"/>
+      <text x="562" y="112" font-size="26" font-weight="700" fill="#1d8a92">4</text>
+      <text x="562" y="142" font-weight="700">Add reagent</text>
+      <text x="562" y="164" font-size="12" fill="#4a5a6a">reagent port,</text>
+      <text x="562" y="180" font-size="12" fill="#4a5a6a">metered dose, stir</text>
+    </g>
+    <g>
+      <rect x="652" y="80" width="130" height="120" rx="10" fill="#eef7f8" stroke="#3AB7BF"/>
+      <text x="717" y="112" font-size="26" font-weight="700" fill="#1d8a92">5</text>
+      <text x="717" y="142" font-weight="700">Read colour</text>
+      <text x="717" y="164" font-size="12" fill="#4a5a6a">same LED,</text>
+      <text x="717" y="180" font-size="12" fill="#4a5a6a">read I</text>
+    </g>
+    <g>
+      <rect x="807" y="80" width="130" height="120" rx="10" fill="#f4f1ea" stroke="#9a8a62"/>
+      <text x="872" y="112" font-size="26" font-weight="700" fill="#9a8a62">6</text>
+      <text x="872" y="142" font-weight="700">Empty</text>
+      <text x="872" y="164" font-size="12" fill="#4a5a6a">waste port,</text>
+      <text x="872" y="180" font-size="12" fill="#4a5a6a">cell to waste bottle</text>
+    </g>
+  </g>
+  <g stroke="#3AB7BF" stroke-width="2.5" marker-end="url(#a)">
+    <line x1="164" y1="140" x2="184" y2="140"/><line x1="319" y1="140" x2="339" y2="140"/>
+    <line x1="474" y1="140" x2="494" y2="140"/><line x1="629" y1="140" x2="649" y2="140"/>
+    <line x1="784" y1="140" x2="804" y2="140"/>
+  </g>
+  <text x="32" y="250" font-size="14" fill="#4a5a6a">Titrations repeat steps 4 and 5 in small additions until the colour changes. Used liquid leaves through the waste port, to its own bottle.</text>
+</svg>

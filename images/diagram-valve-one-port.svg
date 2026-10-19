@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="460" fill="#ffffff"/>
+  <text x="32" y="44" font-size="22" font-weight="700" fill="#0A1628">The valve opens exactly one port at a time</text>
+  <text x="32" y="70" font-size="15" fill="#4a5a6a">The rotor joins the shared line to the port it points at. Every other port is closed, so no two ports are ever connected to each other.</text>
+
+  <g transform="translate(250 268)">
+    <circle r="130" fill="#f6f8fa" stroke="#0A1628" stroke-width="2"/>
+    <g font-size="14" fill="#0A1628" text-anchor="middle">
+      <g stroke="#0A1628" stroke-width="2" fill="#ffffff">
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(0)"/>
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(45)"/>
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(90)"/>
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(135)"/>
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(180)"/>
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(225)"/>
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(270)"/>
+        <rect x="-9" y="-160" width="18" height="34" rx="3" transform="rotate(315)" fill="#3AB7BF"/>
+      </g>
+      <line x1="0" y1="0" x2="-82" y2="-82" stroke="#3AB7BF" stroke-width="12" stroke-linecap="round"/>
+      <circle r="16" fill="#3AB7BF" stroke="#0A1628" stroke-width="2"/>
+            <text x="-138" y="-128" font-weight="700" fill="#1d8a92">open</text>
+      <text x="0" y="40" font-size="13" fill="#4a5a6a">shared line</text>
+      <text x="0" y="56" font-size="13" fill="#4a5a6a">to the pump</text>
+    </g>
+  </g>
+
+  <g font-size="15" fill="#0A1628">
+    <text x="470" y="150" font-weight="700">What this rules out</text>
+    <text x="470" y="180">A reagent port and the tank sample port are never</text>
+    <text x="470" y="200">open together, so there is no path inside the valve</text>
+    <text x="470" y="220">from a reagent bottle to the line that reaches the tank.</text>
+    <text x="470" y="262" font-weight="700">How a port is reached</text>
+    <text x="470" y="292">The valve homes on its switch, then counts steps:</text>
+    <text x="470" y="312">25 full steps = 45° = one port. If the count and the</text>
+    <text x="470" y="332">switch ever disagree, Wavie stops with a fault</text>
+    <text x="470" y="352">instead of guessing.</text>
+  </g>
+</svg>

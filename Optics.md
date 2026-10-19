@@ -2,26 +2,29 @@
 
 The photometer is the part of Wavie that turns a colour into a number.
 
+<img src="images/render-optics.jpg" alt="Render of the photometer, exploded: the cuvette cap at the top, the cuvette, the LED board on the left and the light sensor on the right with the beam between them, the stirrer fan below, and the black cuvette holder at the bottom" width="480">
+
 ## Layout
 
-A clear cell, the cuvette, sits between two small boards. On one side is an LED board with three LEDs. On the other is a light sensor. The cell sits in a black printed holder that keeps stray light out.
+A clear cell, the cuvette, sits between two small boards. On one side is the LED board with three LEDs; on the other, facing it, is the light sensor. The cuvette sits in a black printed holder, with a cap on top and the stirrer below.
 
 | Part | Detail |
 |---|---|
 | LEDs | 540 nm (green), 615 nm (orange) and 880 nm (near infrared) |
-| LED driver | A constant-current driver with 8-bit dimming for each LED |
-| Detector | A TSL2591 light sensor with two channels: visible plus infrared, and infrared only |
-| Optical path | About 10.6 mm through the sample |
-| Cell volume | 3.5 mL usable |
-| Mixing | A 25 mm fan drives the stirrer under the cell |
+| LED driver | AW9523B constant-current driver, with 8-bit brightness control for each LED |
+| Light sensor | TSL2591, with two channels: visible plus infrared, and infrared only |
+| Cell | Up to 3.5 mL |
+| Mixing | A small fan motor under the cell drives the stirrer |
+
+![Diagram: one LED shines through the cell onto the light sensor; three readings give the absorbance](images/diagram-photometer.svg)
 
 ## How a reading is taken
 
 Only one LED is ever on at a time, so each reading belongs to one wavelength.
 
-1. With all LEDs off, the sensor records a dark reading. This is subtracted from everything that follows.
-2. With plain sample in the cell, the chosen LED is switched on and the sensor records the reference intensity, I₀.
-3. After the reagent has reacted, the same LED is switched on again and the sensor records the intensity, I.
+1. **Dark reading.** With every LED off, the sensor records the light that reaches it anyway. This is subtracted from everything that follows.
+2. **Reference, I₀.** With plain sample in the cell, the chosen LED is switched on and the sensor records how much light gets through.
+3. **Reading, I.** After the reagent has reacted, the same LED is switched on again and the sensor records the light again.
 
 Absorbance is then
 
@@ -29,12 +32,26 @@ Absorbance is then
 A = −log₁₀( (I − I_dark) / (I₀ − I_dark) )
 ```
 
-Because the reference and the reading are taken through the same cell, with the same LED, minutes apart, most sources of drift cancel out.
+A darker colour lets less light through, so I falls and A rises. Each test turns A into a concentration with its own calibration.
+
+Because the reference and the reading are taken through the same cell, with the same LED, minutes apart, most sources of drift cancel out. To keep it that way, a reading and its reference get the same LED warm-up and on-time.
+
+## The light sensor
+
+The TSL2591 has two channels. The 540 nm and 615 nm readings use the visible-plus-infrared channel; the 880 nm reading uses the infrared-only channel.
+
+Its sensitivity (gain) and exposure time are adjustable: gain from 1× to 9876×, exposure from 100 to 600 ms. For a test, both are fixed before the reference is taken and kept the same for the reading. Changing gain between the two would add the sensor's own gain error straight into the result.
+
+## The LEDs and their driver
+
+The LED driver controls current rather than voltage, which keeps each LED's brightness steadier as it warms. Each LED's brightness is set in firmware, not by choosing a resistor, so it can be trimmed for each unit at calibration and stored with that unit's reference readings.
+
+The driver is wired so the LEDs stay off when the power comes on, until the firmware sets them.
 
 ## Why three wavelengths
 
-Different tests produce different colours, and a colour absorbs most strongly at a particular wavelength. Green and orange cover colour changes in the visible range. The near-infrared LED covers methods whose colour absorbs beyond what the eye can see.
+Different tests produce different colours, and each colour absorbs most strongly at a particular wavelength. Green and orange cover colour changes in the visible range. The near-infrared LED covers methods whose colour absorbs beyond what the eye can see.
 
 ## Calibration
 
-The brightness of each LED is set in firmware and stored as calibration data for that unit, together with its reference readings. The sensor's gain and exposure time can be fixed for a test, so that a reading and its reference are always taken on the same settings.
+Each unit's dark readings and reference levels for every wavelength are measured at calibration and stored on the unit, together with the LED brightness settings. The dark reading is also measured again at the start of each test.

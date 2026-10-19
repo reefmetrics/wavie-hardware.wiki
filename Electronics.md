@@ -1,34 +1,72 @@
 # Electronics
 
-Wavie has three circuit boards and a sensor module.
+Wavie has three circuit boards and a light sensor module.
 
 | Board | What it does |
 |---|---|
-| Mainboard | Runs the instrument |
-| LED board | Carries the three photometer LEDs and their driver |
-| RGB board | Carries the 33 LEDs of the ring |
+| Mainboard | Runs the instrument: processor, motor drivers, probe inputs, power and connections |
+| LED board | Carries the three photometer LEDs and their constant-current driver |
+| RGB board | Carries the addressable LEDs of the base ring |
 | Light sensor | A TSL2591 module facing the LED board across the cell |
+
+The boards are designed in the open; progress is in the [wavie-hardware](https://github.com/reefmetrics/wavie-hardware) repository.
 
 ## The mainboard
 
+<img src="images/render-mainboard.jpg" alt="Render of the mainboard with its rear connectors labelled: 24 V, CAN, temperature, pH, ORP, salinity and dissolved oxygen" width="640">
+
 | | |
 |---|---|
-| Processor | ESP32-S3 with 16 MB of flash and 8 MB of RAM |
+| Processor | ESP32-S3 module with 16 MB of flash and 8 MB of RAM |
 | Wireless | Wi-Fi and Bluetooth Low Energy |
-| Motor drivers | Two TMC2209 stepper drivers, one for the pump and one for the valve |
-| Probe inputs | pH, ORP and dissolved oxygen, each on its own isolated 16-bit converter; salinity; temperature |
+| Motor drivers | Two TMC2209 stepper drivers: one for the valve, one for the pump |
+| pH, ORP, dissolved oxygen | Each on its own isolated 16-bit converter (ADS1119), behind its own isolator |
+| Salinity | Conductivity circuit with its own oscillator |
+| Temperature | DS18B20 digital probe, through a 3.5 mm jack |
 | Expansion | CAN bus transceiver |
-| USB | USB-C, for recovery and development |
+| USB | USB-C through a USB-to-serial chip, for recovery and development |
 | Power | 24 V DC in, regulated on the board to 5 V and 3.3 V |
+
+### Connections at the back
+
+| Connector | For |
+|---|---|
+| Barrel jack | 24 V power |
+| CAN connector | Expansion devices. It also carries 24 V |
+| 3.5 mm jack | Temperature probe |
+| BNC × 4 | pH, ORP, salinity and dissolved oxygen probes |
 
 ### Why the probe inputs are isolated
 
-A pH or ORP electrode produces a tiny voltage from a source with enormous resistance. Stray currents through the tank water, from pumps, heaters or other probes, easily swamp it. Each of the three electrode inputs has its own galvanic isolation, so the probes cannot disturb each other or pick up noise through the mainboard.
+A pH or ORP electrode produces a tiny voltage from a source with enormous resistance. Stray currents in the tank water from pumps, heaters or other probes easily swamp it. The pH, ORP and dissolved oxygen inputs each have their own galvanic isolation, with both data and power crossing an isolation barrier, so the probes cannot disturb each other or pick up noise through the mainboard. The pH and ORP inputs also use an amplifier that draws femtoamps from the electrode, so reading it does not load it.
+
+### Why salinity has its own oscillator
+
+A conductivity probe must be driven with alternating current; direct current would damage it. The mainboard generates that alternating signal itself, and the firmware checks the oscillator is running before it trusts a salinity reading. A stopped oscillator could otherwise produce a believable but wrong value.
 
 ### Motors
 
-The two stepper drivers are controlled over a serial link, which lets the firmware set the motor current precisely and read back driver temperature warnings. The valve motor is only powered while it moves, which keeps it cool.
+The two stepper drivers share one serial line to the processor. Over it the firmware sets each motor's current precisely and reads back the drivers' temperature warnings, so it can pause before anything overheats. Both motors run in full steps.
 
-## Recovery
+## The LED board
 
-If a firmware update ever fails badly, the USB-C port can be used to re-flash the unit from a computer.
+The photometer's three LEDs (540, 615 and 880 nm) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the mainboard over I²C and passes the bus on to the light sensor. See [Optics](Optics).
+
+## The RGB board
+
+A ring of addressable RGB LEDs at the base of the tower, with a level shifter so the 3.3 V processor can drive the 5 V LEDs reliably. The crescent logo has its own RGB backlight, driven directly by the mainboard. See [Lighting](Lighting).
+
+## Firmware updates and recovery
+
+The firmware is being built to update safely. The flash holds two copies of it: an update is written to the copy not in use; after restarting into it, Wavie checks that every part of the instrument answers before it accepts the update. If the check fails, it goes back to the previous version.
+
+If the firmware is ever badly damaged, the USB-C port can be used to re-flash the unit from a computer.
+
+## Calibration data
+
+Each unit is designed to store two kinds of settings:
+
+- **Factory data**, written when the unit is calibrated: the pump's steps per millilitre in each direction, the valve's home offset, the photometer's dark and reference readings and LED levels, and the probe input settings. A copy is to be kept on our server, so a unit can be restored even after a full erase.
+- **Your data**: Wi-Fi details, probe calibrations, schedules, alert ranges and lighting choices.
+
+A factory reset clears your data and keeps the factory data, so the unit still works after a reset.
