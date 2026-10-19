@@ -1,6 +1,8 @@
 **[Wavie wiki](Home)**
 
 - [How Wavie works](How-Wavie-works)
+- [Specifications](Specifications)
+- [Build history](Build-history)
 
 **The parts**
 - [Fluid path](Fluid-path)
@@ -22,5 +24,7 @@
 **Owning one**
 - [Beta Kit](Beta-Kit)
 - [Parts and links](Parts-and-links)
+- [Care and calibration](Care-and-calibration)
 - [Repair and parts](Repair-and-parts)
 - [Licence](Licence)
+- [Glossary and community](Glossary-and-community)
