@@ -4,9 +4,9 @@ Wavie's mainboard has a CAN bus, the same kind of network used in cars, running 
 
 The CAN connector at the back also carries 24 V, so an expansion device can be powered from Wavie's supply and regulate it down itself.
 
-Two devices are planned. Neither has a confirmed release date or price.
+Two devices are in development. Neither has a confirmed release date or price.
 
 | Device | Idea |
 |---|---|
-| Wavie Dose | A dosing unit that corrects the tank using Wavie's test results |
-| Wavie Power | Switched power and control for the equipment around the tank |
+| [Wavie Power](Wavie-Power) | A switched power strip with eight outlets, for the equipment around the tank |
+| [Wavie Dose](Wavie-Dose) | A dosing pump that corrects the tank using Wavie's test results |

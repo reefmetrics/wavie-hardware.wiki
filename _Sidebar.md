@@ -15,6 +15,10 @@
 - [Software and app](Software-and-app)
 - [Expansion](Expansion)
 
+**In development**
+- [Wavie Power](Wavie-Power)
+- [Wavie Dose](Wavie-Dose)
+
 **Owning one**
 - [Beta Kit](Beta-Kit)
 - [Parts and links](Parts-and-links)

@@ -25,7 +25,12 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 
 - [Reagents](Reagents): what they do, the subscription, and the launch offer
 - [Software and app](Software-and-app)
-- [Expansion](Expansion): the CAN bus, Wavie Dose and Wavie Power
+- [Expansion](Expansion): the CAN bus
+
+## In development
+
+- [Wavie Power](Wavie-Power): an eight-outlet switched power strip
+- [Wavie Dose](Wavie-Dose): a dosing pump driven by Wavie's results
 
 ## Owning one
 
