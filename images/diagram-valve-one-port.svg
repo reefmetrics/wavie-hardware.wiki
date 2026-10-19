@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="Helvetica, Arial, sans-serif">
   <rect width="960" height="460" fill="#0d1418"/>
   <text x="32" y="44" font-size="22" font-weight="700" fill="#e6edf3">The valve opens exactly one port at a time</text>
-  <text x="32" y="70" font-size="15" fill="#9aa7b4">The rotor joins the shared line to the port it points at. Every other port is closed, so no two ports are ever connected to each other.</text>
+  <text x="32" y="70" font-size="15" fill="#9aa7b4">The valve pinches every tube shut except the one it is set to, so no two ports are ever connected to each other.</text>
 
   <g transform="translate(250 268)">
     <circle r="130" fill="#131f26" stroke="#c9d4de" stroke-width="2"/>

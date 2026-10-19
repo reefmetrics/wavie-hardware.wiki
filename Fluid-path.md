@@ -6,19 +6,19 @@ Wavie moves every liquid through one shared path: a rotary valve, a peristaltic 
 
 ## Built-in protection: reagent cannot reach the tank
 
-The rotary valve opens **exactly one port at a time**. The rotor connects the shared line to the port it points at and keeps every other port closed, so two ports are never connected to each other.
+The rotary valve is a **pinch valve**: the eight tubes run through it, and it squeezes every tube shut except the one it is set to. Only **one port is ever open at a time**, so two ports are never connected to each other.
 
 That makes it mechanically impossible for reagent to flow from a reagent bottle into the line that reaches the tank: a reagent port and the tank sample port can never be open together. Used liquid is emptied from the cell through the waste port into its own bottle.
 
 This protection comes from the shape of the valve, not from software, so it holds even if the software goes wrong. The firmware adds a second layer on top: the valve homes before every test, and Wavie refuses to move liquid when it is unsure where the valve is.
 
-![Diagram: the rotor connects the shared line to one port and closes the other seven](images/diagram-valve-one-port.svg)
+![Diagram: the valve leaves one tube open and pinches the other seven shut](images/diagram-valve-one-port.svg)
 
 ## The rotary valve
 
-<img src="images/render-valve.jpg" alt="Render of the rotary valve: the clear housing, the eight-armed rotor and the home switch on the left" width="640">
+<img src="images/render-valve.jpg" alt="Render of the rotary pinch valve: the clear housing over the eight-armed manifold, and the home switch on the left" width="640">
 
-A NEMA 17 stepper motor turns the valve directly, with no gearbox. One revolution of the motor is 200 full steps, and the eight ports sit 45° apart, so each port is exactly 25 steps from the next.
+Eight tubes pass through the valve, one per port. A NEMA 17 stepper motor turns the valve directly, with no gearbox. One revolution of the motor is 200 full steps, and the eight ports sit 45° apart, so each port is exactly 25 steps from the next.
 
 | Ports | Use |
 |---|---|
@@ -52,7 +52,7 @@ The valve motor only needs power while it turns. Between moves its current is tu
 
 *The manifold, printed in Formlabs Rigid 10K.*
 
-The manifold is the part of the valve that every liquid passes through, so its material matters. It is printed in **Formlabs Rigid 10K** resin, chosen for its chemical compatibility. Eight tube connections around the edge lead to the reagents, the sample and the waste; the central connection is the shared line to the pump.
+The manifold is the circular part the eight tubes connect to, and every liquid passes through it, so its material matters. It is printed in **Formlabs Rigid 10K** resin, chosen for its chemical compatibility. The pinch valve works on the tubes around it, opening one at a time.
 
 ## The pump
 
