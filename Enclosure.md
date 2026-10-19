@@ -2,7 +2,7 @@
 
 Wavie is a tower 184 mm tall and 88 mm square.
 
-<img src="images/render-exploded.jpg" alt="Wavie taken apart: the frame, the pump and valve modules, the photometer, and the boards stacked in the base" width="640">
+<img src="images/render-exploded-full.jpg" alt="Wavie fully exploded: the photometer parts on the left, the frame with its tubing in the middle, the pump, the valve and its motor on the right, and the mainboard, RGB board, diffuser and base plate below" width="720">
 
 ## Construction
 

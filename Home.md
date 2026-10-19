@@ -6,7 +6,7 @@ Wavie is an automated water tester for reef aquariums. It reads pH, ORP, salinit
 
 This wiki explains how Wavie works, part by part, in more detail than [the website](https://www.reef-metrics.com). It describes only what has been decided. Wavie is still in development, so where something is planned rather than built, the page says so, and anything still being worked out is left out until it is settled.
 
-<img src="images/render-exploded.jpg" alt="Wavie taken apart: the frame, the pump and valve modules, the photometer and the boards in the base" width="640">
+<img src="images/render-exploded-full.jpg" alt="Wavie fully exploded: the photometer parts on the left, the frame with its tubing in the middle, the pump, the valve and its motor on the right, and the mainboard, RGB board, diffuser and base plate below" width="720">
 
 ## Start here
 
