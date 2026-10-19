@@ -12,7 +12,6 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 
 - [How Wavie works](How-Wavie-works): one test, from tank to result
 - [Specifications](Specifications): every settled number in one place
-- [Build history](Build-history): from a plywood board to the tower
 
 ## The parts
 
@@ -42,3 +41,7 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 - [Repair and parts](Repair-and-parts)
 - [Licence](Licence): what you may and may not do with the designs
 - [Glossary and community](Glossary-and-community): the terms used here, and where to ask questions
+
+---
+
+<sub>Background: [how the design got here](Build-history).</sub>

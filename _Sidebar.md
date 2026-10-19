@@ -2,7 +2,6 @@
 
 - [How Wavie works](How-Wavie-works)
 - [Specifications](Specifications)
-- [Build history](Build-history)
 
 **The parts**
 - [Fluid path](Fluid-path)
@@ -28,3 +27,6 @@
 - [Repair and parts](Repair-and-parts)
 - [Licence](Licence)
 - [Glossary and community](Glossary-and-community)
+
+**Background**
+- [Build history](Build-history)
