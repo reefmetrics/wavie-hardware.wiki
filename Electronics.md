@@ -15,6 +15,10 @@ The boards are designed in the open; progress is in the [wavie-hardware](https:/
 
 <img src="images/render-mainboard.jpg" alt="Render of the mainboard with its rear connectors labelled: 24 V, CAN, temperature, pH, ORP, salinity and dissolved oxygen" width="640">
 
+<img src="images/photo-mainboard.jpg" alt="An earlier mainboard on the bench: the ESP32-S3 module, USB-C, the barrel power jack, the CAN connector, the 3.5 mm temperature jack, two motor drivers with heatsinks and four BNC probe sockets" width="640">
+
+*An earlier mainboard design. Its functions have been validated on the bench.*
+
 | | |
 |---|---|
 | Processor | ESP32-S3 module with 16 MB of flash and 8 MB of RAM |

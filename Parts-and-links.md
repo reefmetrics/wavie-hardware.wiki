@@ -14,7 +14,7 @@ The main bought-in components in Wavie, with where to find them. Links go to the
 
 | Part | What it is | Link |
 |---|---|---|
-| Light sensor | TSL2591 breakout, I²C | |
+| Light sensor | TSL2591 high dynamic range light sensor breakout, I²C | [Adafruit](https://www.adafruit.com/product/1980) |
 | Temperature probe | Waterproof DS18B20 with a TRS (3.5 mm) plug | [Alibaba](https://www.alibaba.com/product-detail/Waterproof-TRS-Connector-DS18B20-Sensor_60520437837.html) |
 | pH and ORP probes | BNC electrodes | [AliExpress](https://www.aliexpress.us/item/3256807388371157.html) |
 | Conductivity probe | For salinity, BNC | [AliExpress](https://www.aliexpress.us/item/2251832658856268.html) |

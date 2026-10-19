@@ -1,6 +1,6 @@
 # The Wavie wiki
 
-<img src="images/render-closed.jpg" alt="Wavie, closed, with its lit base ring and crescent logo" width="480">
+<img src="images/render-installed.jpg" alt="Wavie in its tray beside a nano reef, with three reagent bottles either side and the sample line and probes running into the tank" width="800">
 
 Wavie is an automated water tester for reef aquariums. It reads pH, ORP, salinity and temperature from probes in the tank, and measures alkalinity, calcium, magnesium, nitrate and phosphate by mixing a small sample with reagents and reading the colour that develops.
 
