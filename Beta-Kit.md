@@ -14,7 +14,7 @@ The dissolved oxygen probe is not included. It will be sold separately in the st
 
 ## Launch offer
 
-The first 50 Beta Kit pre-orders get **12 months of the reagent subscription free**, if Beta Kits ship and the subscription goes on sale. See [Reagents](Reagents#launch-offer-a-free-year-for-the-first-50) for how it works.
+The first 50 Beta Kit pre-orders get **12 months of the reagent subscription free**, when Beta Kits ship and the subscription goes on sale. See [Reagents](Reagents#launch-offer-a-free-year-for-the-first-50) for how it works.
 
 ## What to know before ordering
 
