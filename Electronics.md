@@ -60,6 +60,19 @@ The photometer's three LEDs (540, 615 and 880 nm) and an AW9523B constant-curren
 
 A ring of addressable RGB LEDs at the base of the tower, with a level shifter so the 3.3 V processor can drive the 5 V LEDs reliably. The crescent logo has its own RGB backlight, driven directly by the main board. See [Lighting](Lighting).
 
+## Water protection
+
+Wavie sits beside a tank of salt water, so the electronics are built to survive the odd spill or leak.
+
+- **Potted boards.** The main board and the RGB board are fully potted: coated in a waterproof material that keeps water off the components.
+- **Raised main board.** The main board sits above the RGB board in the base, so water pooling under the unit does not reach it.
+- **Splash-resistant sleeve.** The sleeve keeps splashes off the inside.
+- **Short-circuit protection** on the main board.
+
+Wavie is **not** fully waterproof. Do not submerge it, and place it where it will not sit in standing water for long.
+
+If water does damage it, the boards and modules can be replaced by the owner, and ReefMetrics sells replacement parts at cost. See [Repair and parts](Repair-and-parts).
+
 ## Firmware updates and recovery
 
 The firmware is being built to update safely. The flash holds two copies of it: an update is written to the copy not in use; after restarting into it, Wavie checks that every part of the instrument answers before it accepts the update. If the check fails, it goes back to the previous version.

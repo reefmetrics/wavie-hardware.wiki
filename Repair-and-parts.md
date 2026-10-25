@@ -5,6 +5,7 @@ Wavie is designed to be repaired by its owner.
 - The sleeve slides off, and the main assemblies are separate modules held by screws. See [Enclosure](Enclosure).
 - The hardware design files are published as they are made; see [Design files](Design-files).
 - ReefMetrics will sell replacement parts at cost.
+- The boards are potted against water and the main board has short-circuit protection; see [Water protection](Electronics#water-protection).
 - If the firmware is ever damaged, it can be re-flashed over USB-C.
 - The bought-in components are listed on [Parts and links](Parts-and-links).
 
