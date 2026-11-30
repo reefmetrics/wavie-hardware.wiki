@@ -94,7 +94,7 @@ The printed chassis came together, and the first custom boards came back from th
 
 <img src="images/photo-mainboard.jpg" alt="An earlier main board design with its four BNC probe sockets" width="480">
 
-*An earlier main board design, whose functions have been validated on the bench.*
+*An earlier main board design, whose functions have been validated on the bench. The latest revision has not been manufactured yet; it will be ordered once the project is funded.*
 
 ## Now
 

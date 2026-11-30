@@ -17,7 +17,7 @@ The boards are designed in the open. Their schematics and layouts are in the [de
 
 <img src="images/photo-mainboard.jpg" alt="An earlier main board on the bench: the ESP32-S3 module, USB-C, the barrel power jack, the CAN connector, the 3.5 mm temperature jack, two motor drivers with heatsinks and four BNC probe sockets" width="640">
 
-*An earlier main board design. Its functions have been validated on the bench.*
+*An earlier main board design, whose functions have been validated on the bench. The latest revision, shown in the render above, has not been manufactured yet; it will be ordered once the project is funded.*
 
 | | |
 |---|---|
