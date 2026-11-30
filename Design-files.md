@@ -28,6 +28,12 @@ In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as Eas
 | LED array | `led-array/` |
 | RGB board | `rgb-board/` |
 
+### View them online
+
+[![Open the boards in EasyEDA on OSHWLab](https://img.shields.io/badge/OSHWLab-Open%20the%20boards%20in%20EasyEDA-1677FF?style=for-the-badge&logo=easyeda&logoColor=white)](https://oshwlab.com/fatguy1216/wavie-v0-2)
+
+All three boards are also published on [OSHWLab](https://oshwlab.com/fatguy1216/wavie-v0-2), EasyEDA's open hardware platform, where you can browse the schematics, the board layouts in 3D and the parts list in your browser, with nothing to install. The printable parts are attached there as STL files.
+
 ## What you may do with them
 
 Build, repair and modify a Wavie for your own use, and share your changes with credit. Not for commercial use. See [Licence](Licence).

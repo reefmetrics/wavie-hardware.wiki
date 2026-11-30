@@ -24,6 +24,7 @@
 - [Beta Kit](Beta-Kit)
 - [Parts and links](Parts-and-links)
 - [Design files](Design-files)
+- [Boards on OSHWLab](https://oshwlab.com/fatguy1216/wavie-v0-2)
 - [Care and calibration](Care-and-calibration)
 - [Repair and parts](Repair-and-parts)
 - [Licence](Licence)

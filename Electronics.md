@@ -9,7 +9,7 @@ Wavie has three circuit boards and a light sensor module.
 | RGB board | Carries the addressable LEDs of the base ring |
 | Light sensor | A TSL2591 module facing the LED array across the cell |
 
-The boards are designed in the open. Their schematics and layouts are in the [design files](Design-files).
+The boards are designed in the open. Their schematics and layouts are in the [design files](Design-files), and you can explore them in your browser on [OSHWLab](https://oshwlab.com/fatguy1216/wavie-v0-2).
 
 ## The main board
 
