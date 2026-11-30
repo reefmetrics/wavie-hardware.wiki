@@ -4,6 +4,10 @@
 
 Wavie is an automated water tester for reef aquariums. It reads pH, ORP, salinity and temperature from probes in the tank, and measures alkalinity, calcium, magnesium, nitrate and phosphate by mixing a small sample with reagents and reading the colour that develops.
 
+[![Watch: Introducing Wavie](https://img.youtube.com/vi/ifv6hqerLiE/maxresdefault.jpg)](https://youtu.be/ifv6hqerLiE)
+
+*Watch [Introducing Wavie](https://youtu.be/ifv6hqerLiE) on YouTube.*
+
 This wiki explains how Wavie works, part by part, in more detail than [the website](https://www.reef-metrics.com). It describes only what has been decided. Wavie is still in development, so where something is planned rather than built, the page says so, and anything still being worked out is left out until it is settled.
 
 <img src="images/render-exploded-full.jpg" alt="Wavie fully exploded: the photometer parts on the left, the frame with its tubing in the middle, the pump, the valve and its motor on the right, and the main board, RGB board, diffuser and base plate below" width="720">
