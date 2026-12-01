@@ -34,6 +34,4 @@ Wavie is structured to work independently. ReefMetrics will likely support devic
 
 ## Source
 
-The firmware and the app are still in development and not public yet. We plan to open-source as much of the firmware as possible.
-
-The software is licensed under PolyForm Noncommercial 1.0.0.
+The firmware and the app are still in development and not public yet. We plan to publish the source of as much of the firmware as possible, under PolyForm Noncommercial 1.0.0: free to read, use and modify for non-commercial purposes.

@@ -4,13 +4,13 @@ Wavie moves every liquid through one shared path: a rotary valve, a peristaltic 
 
 ![Diagram: the shared fluid path](images/diagram-fluid-path.svg)
 
-## Built-in protection: reagent cannot reach the tank
+## Built-in protection: keeping reagent out of the tank
 
 The rotary valve is a **pinch valve**: the eight tubes run through it, and it squeezes every tube shut except the one it is set to. Only **one port is ever open at a time**, so two ports are never connected to each other.
 
-That makes it mechanically impossible for reagent to flow from a reagent bottle into the line that reaches the tank: a reagent port and the tank sample port can never be open together. Used liquid is emptied from the cell through the waste port into its own bottle.
+So a reagent bottle and the line that reaches the tank are never open at the same time: reagent cannot flow from a bottle straight into the tank line. Used liquid is emptied from the cell through the waste port into its own bottle.
 
-This protection comes from the shape of the valve, not from software, so it holds even if the software goes wrong. The firmware adds a second layer on top: the valve homes before every test, and Wavie refuses to move liquid when it is unsure where the valve is.
+That part of the protection comes from the shape of the valve, not from software. The pump, the manifold and the cell are shared, though, and the pump runs both ways, so the firmware is designed to add a second layer: used liquid is only pumped out through the waste port, the valve homes before every test, and Wavie refuses to move liquid when it is unsure where the valve is.
 
 ![Diagram: the valve leaves one tube open and pinches the other seven shut](images/diagram-valve-one-port.svg)
 
@@ -95,7 +95,7 @@ The firmware is being written to these rules. Each one is checked before anythin
 | Unknown valve position | The valve homes first, or the step is refused |
 | Homing takes too long | The move stops at a set limit instead of grinding |
 | Pump not calibrated | No measured dose is allowed |
-| Empty reagent or full waste | The test does not start |
+| Reagent estimated empty, or waste estimated full | The test does not start. Levels are estimated from what has been pumped; there are no level sensors |
 | Motor driver too hot | Motion pauses and Wavie reports it |
 
 When Wavie starts up, it empties the cell to waste and homes the valve before it accepts any command. If a test is cancelled at any point, the cell is emptied and rinsed, the valve is homed and the motors are switched off. No path leaves liquid sitting in the cell.

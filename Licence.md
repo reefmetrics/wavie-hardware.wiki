@@ -17,7 +17,7 @@ You may not:
 
 ## Not covered
 
-Reagent formulations and the firmware are still in development, are not published yet and are not part of this licence. The reagent formulations will be published, and we plan to open-source as much of the firmware as possible, under terms we will set out at the time. See [Reagents](Reagents) and [Software and app](Software-and-app).
+Reagent formulations and the firmware are still in development, are not published yet and are not part of this licence. The reagent formulations will be published, and we plan to publish the source of as much of the firmware as possible, under PolyForm Noncommercial 1.0.0. See [Reagents](Reagents) and [Software and app](Software-and-app).
 
 ## A note on the word "open"
 

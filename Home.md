@@ -21,7 +21,7 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 
 ## The parts
 
-- [Fluid path](Fluid-path): the pump, the rotary valve, the manifold, the tubing and the cell, and why reagent cannot reach the tank
+- [Fluid path](Fluid-path): the pump, the rotary valve, the manifold, the tubing and the cell, and how reagent is kept out of the tank
 - [Optics](Optics): the three-wavelength photometer
 - [Electronics](Electronics): the main board and the boards around it
 - [Probes](Probes): pH, ORP, salinity, temperature and dissolved oxygen
