@@ -2,6 +2,8 @@
 
 Wavie's hardware design files are published in the [wavie-hardware repository](https://github.com/reefmetrics/wavie-hardware). They are pre-release designs: they show Wavie as it is being built and will change before Beta Kits ship.
 
+**Downloads:** the [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) bundles the 18 printable parts as STL files, a BOM (CSV) for each board with LCSC part numbers, and the three EasyEDA Pro projects.
+
 ## Mechanical CAD
 
 In [`cad/`](https://github.com/reefmetrics/wavie-hardware/tree/main/cad), made in [FreeCAD](https://www.freecad.org) 1.1 (free). Open `WavieFrame/wavieFrame.FCStd` to see the whole instrument; it links the other parts, so keep the folders together.
