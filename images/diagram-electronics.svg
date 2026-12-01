@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Helvetica, Arial, sans-serif">
+  <title>Wavie main board: block diagram and power tree</title>
+  <desc>24 V comes in on a barrel jack. It feeds the two TMC2209 stepper drivers, the CAN connector, and a TPS54360 buck converter that makes 5 V. An AMS1117 makes 3.3 V from 5 V for the ESP32-S3 and the logic. Three ADM3260 isolators each make an isolated 5 V supply and carry I2C for one probe channel: pH and ORP through LMP7721 amplifiers into ADS1119 converters, and dissolved oxygen through an XC6206 3.0 V regulator and a TP5551 amplifier into an ADS1119. The salinity circuit (CD4060 oscillator, LM2660 charge pump, TL074) runs from 5 V and feeds the ESP32's ADC. The ESP32 also talks to the LED array and light sensor over I2C, the temperature probe over 1-Wire, the RGB board through a level shifter, the CAN bus through an SN65HVD230, and USB-C through a CP2102.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6675"/></marker>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2700f"/></marker>
+    <style>
+      .t{fill:#1b2430;font-size:14px}
+      .s{fill:#5b6675;font-size:12px}
+      .h{fill:#1b2430;font-size:15px;font-weight:bold}
+      .w{fill:#ffffff;font-size:15px;font-weight:bold}
+      .ws{fill:#cfe9ec;font-size:12px}
+      .sec{fill:#5b6675;font-size:12px;font-weight:bold;letter-spacing:2px}
+      .pw{stroke:#c2700f;stroke-width:2.2;fill:none}
+      .sg{stroke:#5b6675;stroke-width:1.6;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#ffffff"/>
+
+  <text x="30" y="38" class="h" style="font-size:20px">Wavie main board: block diagram and power tree</text>
+  <text x="30" y="60" class="s">Orange lines carry power, grey lines carry signals. Drawn from the V0.1 schematic.</text>
+
+  <!-- POWER column -->
+  <text x="30" y="98" class="sec">POWER</text>
+  <rect x="30" y="110" width="210" height="54" rx="8" fill="#fdf1e2" stroke="#c2700f"/>
+  <text x="44" y="133" class="h">24 V DC in</text><text x="44" y="152" class="s">barrel jack (VCC)</text>
+
+  <rect x="30" y="214" width="210" height="54" rx="8" fill="#fdf1e2" stroke="#c2700f"/>
+  <text x="44" y="237" class="h">TPS54360 buck</text><text x="44" y="256" class="s">24 V to +5 V</text>
+
+  <rect x="30" y="318" width="210" height="54" rx="8" fill="#fdf1e2" stroke="#c2700f"/>
+  <text x="44" y="341" class="h">AMS1117-3.3</text><text x="44" y="360" class="s">+5 V to +3.3 V (logic)</text>
+
+  <path class="pw" d="M135,164 V210" marker-end="url(#p)"/>
+  <path class="pw" d="M135,268 V314" marker-end="url(#p)"/>
+
+  <!-- 24V loads -->
+  <rect x="30" y="430" width="210" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="44" y="453" class="h">TMC2209 x2</text><text x="44" y="472" class="s">valve (NEMA 17) and</text><text x="44" y="486" class="s">pump (NEMA 11) steppers</text>
+  <rect x="30" y="512" width="210" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="44" y="535" class="h">CAN connector</text><text x="44" y="554" class="s">SN65HVD230, 250 kbps;</text><text x="44" y="568" class="s">also carries 24 V</text>
+  <path class="pw" d="M30,137 H16 V461 H26" marker-end="url(#p)"/>
+  <path class="pw" d="M16,461 V543 H26" marker-end="url(#p)"/>
+
+  <!-- CONTROLLER -->
+  <rect x="470" y="300" width="250" height="110" rx="12" fill="#0d1520" stroke="#0d1520"/>
+  <text x="490" y="330" class="w">ESP32-S3</text>
+  <text x="490" y="352" class="ws">16 MB flash, 8 MB PSRAM</text>
+  <text x="490" y="370" class="ws">Wi-Fi and Bluetooth LE</text>
+  <text x="490" y="388" class="ws">ADC reads salinity</text>
+  <path class="pw" d="M240,345 H466" marker-end="url(#p)"/>
+  <text x="300" y="338" class="s">+3.3 V</text>
+
+  <!-- motor UART -->
+  <path class="sg" d="M470,395 H360 V461 H244" marker-end="url(#a)"/>
+  <text x="372" y="452" class="s">UART (current, temp warnings)</text>
+  <path class="sg" d="M470,402 H380 V543 H244" marker-end="url(#a)"/>
+  <text x="388" y="534" class="s">CAN TX/RX</text>
+
+  <!-- ISOLATED PROBE CHANNELS -->
+  <text x="840" y="98" class="sec">ISOLATED PROBE CHANNELS</text>
+  <g>
+    <rect x="840" y="110" width="330" height="70" rx="8" fill="#e9f6f7" stroke="#1f9aa8"/>
+    <text x="854" y="133" class="h">pH</text>
+    <text x="854" y="152" class="t">BNC, LMP7721 femtoamp amp, ADS1119</text>
+    <text x="854" y="170" class="s">behind ADM3260: isolated +5 V and I2C</text>
+    <rect x="840" y="192" width="330" height="70" rx="8" fill="#e9f6f7" stroke="#1f9aa8"/>
+    <text x="854" y="215" class="h">ORP</text>
+    <text x="854" y="234" class="t">BNC, LMP7721 femtoamp amp, ADS1119</text>
+    <text x="854" y="252" class="s">behind ADM3260: isolated +5 V and I2C</text>
+    <rect x="840" y="274" width="330" height="70" rx="8" fill="#e9f6f7" stroke="#1f9aa8"/>
+    <text x="854" y="297" class="h">Dissolved oxygen</text>
+    <text x="854" y="316" class="t">BNC, XC6206 3.0 V, TP5551 amp, ADS1119</text>
+    <text x="854" y="334" class="s">behind ADM3260: isolated +5 V and I2C</text>
+  </g>
+  <path class="sg" d="M836,160 H770 V320 H724" marker-end="url(#a)"/>
+  <path class="sg" d="M836,242 H770"/>
+  <path class="sg" d="M836,324 H770"/>
+  <text x="730" y="312" class="s">I2C</text>
+  <path class="pw" d="M240,241 H800 V145 H836" marker-end="url(#p)"/>
+  <path class="pw" d="M800,227 H836" marker-end="url(#p)"/>
+  <path class="pw" d="M800,241 V309 H836" marker-end="url(#p)"/>
+  <text x="470" y="234" class="s">+5 V into each ADM3260 (and the salinity circuit)</text>
+
+  <!-- salinity -->
+  <rect x="840" y="368" width="330" height="70" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="854" y="391" class="h">Salinity (conductivity)</text>
+  <text x="854" y="410" class="t">BNC, CD4060 oscillator, LM2660, TL074</text>
+  <text x="854" y="428" class="s">AC excitation, +5 V, read by the ESP32 ADC</text>
+  <path class="sg" d="M836,403 H760 V380 H724" marker-end="url(#a)"/>
+
+  <!-- peripherals -->
+  <text x="470" y="478" class="sec">ON THE ESP32</text>
+  <rect x="470" y="490" width="330" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="484" y="513" class="h">LED array and light sensor</text>
+  <text x="484" y="532" class="t">I2C: AW9523B driving 540 / 615 / 880 nm LEDs;</text>
+  <text x="484" y="547" class="s">the bus passes on to the TSL2591</text>
+  <rect x="470" y="564" width="330" height="48" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="484" y="586" class="h">Temperature</text><text x="590" y="586" class="t">DS18B20, 1-Wire, 3.5 mm jack</text>
+  <text x="484" y="603" class="s">also used to correct the other probes</text>
+  <rect x="470" y="624" width="330" height="48" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="484" y="646" class="h">RGB board</text><text x="568" y="646" class="t">33 LEDs, 74AHCT level shifter</text>
+  <text x="484" y="663" class="s">logo backlight driven from the main board</text>
+  <rect x="470" y="684" width="330" height="48" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="484" y="706" class="h">USB-C</text><text x="540" y="706" class="t">CP2102 USB-to-serial</text>
+  <text x="484" y="723" class="s">re-flashing and development</text>
+  <path class="sg" d="M595,410 V486" marker-end="url(#a)"/>
+  <path class="sg" d="M820,410 V0" style="display:none"/>
+  <path class="sg" d="M710,410 V470 H820 V588 H804" marker-end="url(#a)"/>
+  <path class="sg" d="M820,588 V648 H804" marker-end="url(#a)"/>
+  <path class="sg" d="M820,648 V708 H804" marker-end="url(#a)"/>
+
+  <text x="30" y="780" class="s">Source: main board V0.1 in github.com/reefmetrics/wavie-hardware (pcb/main-board). V0.1 is the revised design and has not been built yet.</text>
+</svg>

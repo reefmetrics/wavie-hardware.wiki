@@ -31,6 +31,12 @@ The boards are designed in the open. Their schematics and layouts are in the [de
 | USB | USB-C through a USB-to-serial chip, for recovery and development |
 | Power | 24 V DC in, regulated on the board to 5 V and 3.3 V |
 
+### Block diagram and power tree
+
+<img src="images/diagram-electronics.svg" alt="Block diagram of the main board: 24 V feeds the stepper drivers, the CAN connector and a buck converter to 5 V; 3.3 V for the logic comes from 5 V; three isolators each make an isolated 5 V supply and carry I2C for the pH, ORP and dissolved oxygen channels" width="900">
+
+*The main board V0.1, drawn from its schematic. 24 V feeds the stepper drivers, the CAN connector and the buck converter; everything else runs from 5 V or 3.3 V, and each isolated probe channel gets its own supply from its ADM3260.*
+
 ### Connections at the back
 
 | Connector | For |
