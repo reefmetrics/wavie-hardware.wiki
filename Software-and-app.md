@@ -28,6 +28,10 @@ One app for the ReefMetrics ecosystem, planned for iOS, Android and the web:
 
 The app finds a new Wavie over Bluetooth and hands it your Wi-Fi details. After that, Wavie talks to the app over the internet.
 
+## Independent by design
+
+Wavie is structured to work independently. ReefMetrics will likely support devices through its own backend server, but that is not meant to be the only option for owners who want to run Wavie on their own.
+
 ## Source
 
 The firmware and the app are still in development and not public yet. We plan to open-source as much of the firmware as possible.

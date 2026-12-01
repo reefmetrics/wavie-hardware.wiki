@@ -1,6 +1,6 @@
 # Repair and parts
 
-Wavie is designed to be repaired by its owner.
+Wavie is designed to be repaired by its owner. It is structured to operate independently: maintenance and replacement parts will be offered by ReefMetrics, but you are not meant to depend on them.
 
 - The sleeve slides off, and the main assemblies are separate modules held by screws. See [Enclosure](Enclosure).
 - The hardware design files are published as they are made; see [Design files](Design-files).

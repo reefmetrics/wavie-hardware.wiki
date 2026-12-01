@@ -71,7 +71,7 @@ Wavie sits beside a tank of salt water, so the electronics are built to survive 
 
 Wavie is **not** fully waterproof. Do not submerge it, and place it where it will not sit in standing water for long.
 
-If water does damage it, the boards and modules can be replaced by the owner, and ReefMetrics sells replacement parts at cost. See [Repair and parts](Repair-and-parts).
+If water does damage it, the boards and modules can be replaced by the owner, and ReefMetrics will sell replacement parts at cost. See [Repair and parts](Repair-and-parts).
 
 ## Firmware updates and recovery
 
