@@ -30,4 +30,6 @@ The app finds a new Wavie over Bluetooth and hands it your Wi-Fi details. After 
 
 ## Source
 
+The firmware and the app are still in development and not public yet. We plan to open-source as much of the firmware as possible.
+
 The software is licensed under PolyForm Noncommercial 1.0.0.

@@ -98,6 +98,8 @@ The printed chassis came together, and the first custom boards came back from th
 
 ## Now
 
+The first main board did its job: bench testing validated its functions and showed what needed to change. The revised boards are designed and published, and will be built once funding allows.
+
 Wavie is in development, and the Wavie Beta Kit is open for [pre-order](https://www.reef-metrics.com/#beta-kit). Progress is posted on [Discord](https://discord.gg/4rHbTdAK5G).
 
 <img src="images/render-installed.jpg" alt="Wavie today, in its tray beside a nano reef with the reagent bottles either side" width="640">

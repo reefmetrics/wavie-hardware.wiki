@@ -29,4 +29,4 @@ The [Pre-order Terms](https://www.reef-metrics.com/terms) are the full statement
 
 ## Will the formulations be published?
 
-Not today. Unlike the hardware, the reagent formulations are not published. If the project gains traction, we may publish them in future. That is an intention, not a promise, and no date is set.
+Not yet: the chemistry is still in development. We plan to publish as much of it as possible. Reagents for Wavie will still be made by ReefMetrics and sold as a subscription, which funds the project. No date is set.
