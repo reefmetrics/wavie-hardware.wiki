@@ -76,9 +76,9 @@ The printed chassis came together, and the first custom boards came back from th
 
 *An optical bench test with real cuvettes, April 2026.*
 
-<img src="images/pump-drops.gif" alt="An early pump prototype releasing single drops at a steady rate" width="320">
+<img src="images/pump-drops.gif" alt="An early pump prototype pushing a drop out to the end of a tube and drawing it back in, over and over" width="320">
 
-*An early pump prototype dispensing one drop at a time, April 2026.*
+*An early pump prototype pushing a drop out and drawing it back in, over and over, to show how finely it can meter, April 2026.*
 
 <img src="images/history-2026-04-manifold-print.jpg" alt="A printed manifold on a cutting mat" width="480">
 

@@ -70,9 +70,9 @@ The pump is driven by a NEMA 11 stepper motor and runs in both directions: forwa
 
 Full steps are fine enough that the motor's resolution is not what limits accuracy, so the pump does not need microstepping.
 
-<img src="images/pump-drops.gif" alt="An early pump prototype releasing single drops from the end of a tube at a steady rate" width="320">
+<img src="images/pump-drops.gif" alt="An early pump prototype pushing a drop out to the end of a tube and drawing it back in, over and over" width="320">
 
-*An early pump prototype dispensing one drop at a time at a steady rate. [Full clip (MP4)](images/pump-drops.mp4).*
+*An early pump prototype pushing a drop out to the end of the tube and drawing it back in, over and over, to show how finely it can meter. [Full clip (MP4)](images/pump-drops.mp4).*
 
 ## Tubing
 
