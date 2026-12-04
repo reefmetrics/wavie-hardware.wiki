@@ -2,7 +2,7 @@
 
 Wavie's hardware design files are published in the [wavie-hardware repository](https://github.com/reefmetrics/wavie-hardware). They are pre-release designs: they show Wavie as it is being built and will change before Beta Kits ship.
 
-**Downloads:** the [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) bundles the 18 printable parts as STL files, a BOM (CSV) for each board with LCSC part numbers, and the three EasyEDA Pro projects.
+**Downloads:** the [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) bundles the 18 printable parts as STL files, a BOM (CSV) for each board with LCSC part numbers, Gerber and drill files for each board, the schematics as PDFs, and the three EasyEDA Pro projects.
 
 ## Mechanical CAD
 
@@ -38,7 +38,14 @@ The [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases
 | `wavie-cuvette-holder.stl`, `wavie-cuvette-cap.stl`, `wavie-cuvette-tube-slot.stl` | The holder, cap and tube guide around the cell |
 | `wavie-stirrer-magnet-holder.stl` | Holds the stirring magnet on the stirrer motor |
 
-The manifold is printed in Formlabs Rigid 10K resin for its chemical resistance; see [Parts and links](Parts-and-links). Print settings for the other parts will be added here.
+The manifold is printed in Formlabs Rigid 10K resin for its chemical resistance; see [Parts and links](Parts-and-links). The other parts were ordered from [JLCPCB's 3D printing service](https://jlcpcb.com/3d-printing), so no printer of your own is needed: upload the STL, choose the material, and they are printed and shipped. These are the settings used for the November 2026 set:
+
+| Parts | Process | Material | Finish |
+|---|---|---|---|
+| Frame, sleeve, base plate, valve body and top, pump motor plate, roller carrier and rollers (3), cuvette holder, cap and tube guide, logo LED bracket | SLA resin | Imagine Black | General sanding |
+| Logo insert | SLA resin | 8001 resin, transparent | |
+
+The 14 parts in that order cost about $16.50 to print, before shipping. The diffuser and pump cover were printed in an earlier batch.
 
 ## Circuit boards
 
