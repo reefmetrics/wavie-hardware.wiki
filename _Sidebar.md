@@ -2,6 +2,9 @@
 
 - [How Wavie works](How-Wavie-works)
 - [Specifications](Specifications)
+- [Design calculations](Design-calculations)
+- [Safety analysis](Safety-analysis)
+- [Test plan](Test-plan)
 
 **The parts**
 - [Fluid path](Fluid-path)

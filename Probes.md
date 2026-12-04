@@ -24,6 +24,10 @@ The probe calibration routines are part of the firmware and app, which are still
 - **Bad calibrations are refused.** If a calibration produces values outside sensible limits, it is rejected and the previous calibration is kept, so a channel never ends up worse than it started.
 - **Readings are filtered.** Each value is the median of several samples, with outliers thrown out, and taken while the motors are idle where possible.
 
+## Input ranges
+
+The pH input covers about pH 1.5 to 12.5 and the ORP input about ±1,080 mV, set by the amplifier gain on the main board. A reef tank sits well inside both. A reading at the edge of either range means the amplifier is saturated, and is treated as a fault. The working is on [Design calculations](Design-calculations#probe-front-ends).
+
 ## Temperature
 
 A DS18B20 digital probe, read to 0.0625 °C. Every reading is checked for transmission errors, and a failed check counts as no reading rather than a wrong one. Each unit can store a small offset to trim it.

@@ -68,7 +68,7 @@ The pump is driven by a NEMA 11 stepper motor and runs in both directions: forwa
 | Default speed | About 18.6 seconds per millilitre |
 | Calibration | Each unit is calibrated by weight, separately in each direction, because the two can differ. The values are stored on the unit |
 
-Full steps are fine enough that the motor's resolution is not what limits accuracy, so the pump does not need microstepping.
+Full steps are fine enough that the motor's resolution is not what limits accuracy, so the pump does not need microstepping. What one step is worth in dKH and ppm, and what does limit accuracy, is worked through on [Design calculations](Design-calculations#titration-what-one-step-means-in-reef-units).
 
 <img src="images/pump-drops.gif" alt="An early pump prototype pushing a drop out to the end of a tube and drawing it back in, over and over" width="320">
 
@@ -97,5 +97,7 @@ The firmware is being written to these rules. Each one is checked before anythin
 | Pump not calibrated | No measured dose is allowed |
 | Reagent estimated empty, or waste estimated full | The test does not start. Levels are estimated from what has been pumped; there are no level sensors |
 | Motor driver too hot | Motion pauses and Wavie reports it |
+
+Two more checks came out of the [safety analysis](Safety-analysis) and are being added: the valve returns to home and checks the switch before any move that empties the cell, and the motor drivers' stall detection stops a jammed valve.
 
 When Wavie starts up, it empties the cell to waste and homes the valve before it accepts any command. If a test is cancelled at any point, the cell is emptied and rinsed, the valve is homed and the motors are switched off. No path leaves liquid sitting in the cell.

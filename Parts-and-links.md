@@ -15,6 +15,7 @@ The main bought-in components in Wavie, with where to find them. Links go to the
 | Part | What it is | Link |
 |---|---|---|
 | Light sensor | TSL2591 high dynamic range light sensor breakout, I²C | [Adafruit](https://www.adafruit.com/product/1980) |
+| Photometer LEDs | 530 nm OSRAM LT Q39G, 615 nm ROHM SML-D14U2WT86A, 880 nm SunLED XZTHI53W (all 0603, on the LED array) | LCSC C2900033, C5336696, C6759194 |
 | Temperature probe | Waterproof DS18B20 with a TRS (3.5 mm) plug | [Alibaba](https://www.alibaba.com/product-detail/Waterproof-TRS-Connector-DS18B20-Sensor_60520437837.html) |
 | pH and ORP probes | BNC electrodes | [AliExpress](https://www.aliexpress.us/item/3256807388371157.html) |
 | Conductivity probe | For salinity, BNC | [AliExpress](https://www.aliexpress.us/item/2251832658856268.html) |

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="Helvetica, Arial, sans-serif">
+  <title>Wavie firmware architecture</title>
+  <desc>The firmware is planned in layers. At the top, the network and app link, the scheduler and the probe reader all send requests to the test runner. The test runner steps through a test as a state machine. Every motion request from the test runner passes through the safety layer, which checks the cell volume, the valve position, the pump calibration and the reagent and waste estimates before passing it to the drivers. The drivers control the valve and pump motors, the photometer, and the probe converters. Storage holds factory data and user data separately, and the firmware itself is kept in two copies for safe updates.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6675"/></marker>
+    <style>
+      .t{fill:#1b2430;font-size:14px}
+      .s{fill:#5b6675;font-size:12px}
+      .h{fill:#1b2430;font-size:15px;font-weight:bold}
+      .w{fill:#ffffff;font-size:15px;font-weight:bold}
+      .ws{fill:#ffd9d9;font-size:12px}
+      .sec{fill:#5b6675;font-size:12px;font-weight:bold;letter-spacing:2px}
+      .sg{stroke:#5b6675;stroke-width:1.6;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <text x="30" y="38" class="h" style="font-size:20px">Wavie firmware architecture (planned)</text>
+  <text x="30" y="60" class="s">ESP32-S3. The firmware is in development; this is the structure it is being written to.</text>
+
+  <text x="30" y="100" class="sec">REQUESTS</text>
+  <rect x="30" y="112" width="250" height="70" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="44" y="136" class="h">Network and app link</text><text x="44" y="155" class="s">Wi-Fi; Bluetooth for setup</text><text x="44" y="170" class="s">results out, commands in</text>
+  <rect x="310" y="112" width="250" height="70" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="324" y="136" class="h">Scheduler</text><text x="324" y="155" class="s">runs tests at the times the owner</text><text x="324" y="170" class="s">sets, stored on the unit</text>
+  <rect x="590" y="112" width="250" height="70" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="604" y="136" class="h">Probe reader</text><text x="604" y="155" class="s">about once a minute; median filter;</text><text x="604" y="170" class="s">temperature first, then corrections</text>
+  <rect x="870" y="112" width="300" height="70" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
+  <text x="884" y="136" class="h">Lighting</text><text x="884" y="155" class="s">RGB ring and logo; status colours;</text><text x="884" y="170" class="s">brightness capped</text>
+
+  <rect x="30" y="232" width="810" height="120" rx="12" fill="#e9f6f7" stroke="#1f9aa8"/>
+  <text x="50" y="260" class="h">Test runner: one test as a state machine</text>
+  <g class="t" font-size="13">
+    <rect x="50" y="278" width="96" height="44" rx="6" fill="#fff" stroke="#1f9aa8"/><text x="62" y="305">Home valve</text>
+    <rect x="160" y="278" width="96" height="44" rx="6" fill="#fff" stroke="#1f9aa8"/><text x="172" y="298">Rinse and</text><text x="172" y="313">fill sample</text>
+    <rect x="270" y="278" width="96" height="44" rx="6" fill="#fff" stroke="#1f9aa8"/><text x="282" y="298">Dark and</text><text x="282" y="313">reference I₀</text>
+    <rect x="380" y="278" width="96" height="44" rx="6" fill="#fff" stroke="#1f9aa8"/><text x="392" y="298">Add reagent</text><text x="392" y="313">and stir</text>
+    <rect x="490" y="278" width="96" height="44" rx="6" fill="#fff" stroke="#1f9aa8"/><text x="502" y="298">Read I,</text><text x="502" y="313">or titrate</text>
+    <rect x="600" y="278" width="96" height="44" rx="6" fill="#fff" stroke="#1f9aa8"/><text x="612" y="298">Empty to</text><text x="612" y="313">waste, rinse</text>
+    <rect x="710" y="278" width="110" height="44" rx="6" fill="#fff" stroke="#1f9aa8"/><text x="722" y="298">Result with</text><text x="722" y="313">calibration</text>
+  </g>
+  <path class="sg" d="M146,300 H156" marker-end="url(#a)"/><path class="sg" d="M256,300 H266" marker-end="url(#a)"/><path class="sg" d="M366,300 H376" marker-end="url(#a)"/><path class="sg" d="M476,300 H486" marker-end="url(#a)"/><path class="sg" d="M586,300 H596" marker-end="url(#a)"/><path class="sg" d="M696,300 H706" marker-end="url(#a)"/>
+  <text x="50" y="342" class="s">Any fault or cancel at any step: empty the cell to waste, rinse, home the valve, switch the motors off.</text>
+
+  <path class="sg" d="M155,182 V228" marker-end="url(#a)"/>
+  <path class="sg" d="M435,182 V228" marker-end="url(#a)"/>
+  <path class="sg" d="M715,182 V200 H1020 V430" marker-end="url(#a)"/>
+  <text x="1030" y="320" class="s">reads only,</text><text x="1030" y="336" class="s">no motion</text>
+
+  <rect x="30" y="400" width="810" height="96" rx="12" fill="#7a1f1f" stroke="#7a1f1f"/>
+  <text x="50" y="428" class="w">Safety layer: every motion request is checked here before it reaches a motor</text>
+  <text x="50" y="452" class="ws">Cell stays at or under 3.5 mL · valve position known (else home first) · pump calibrated · reagent not empty, waste not full</text>
+  <text x="50" y="472" class="ws">Homing time limit · driver temperature and stall flags · check home before emptying the cell · refuse rather than guess</text>
+  <path class="sg" d="M435,352 V396" marker-end="url(#a)"/>
+
+  <text x="30" y="540" class="sec">DRIVERS</text>
+  <rect x="30" y="552" width="190" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/><text x="44" y="576" class="h">Valve motor</text><text x="44" y="596" class="s">TMC2209, home switch</text>
+  <rect x="236" y="552" width="190" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/><text x="250" y="576" class="h">Pump motor</text><text x="250" y="596" class="s">TMC2209, both directions</text>
+  <rect x="442" y="552" width="190" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/><text x="456" y="576" class="h">Photometer</text><text x="456" y="596" class="s">AW9523B LEDs, TSL2591</text>
+  <rect x="648" y="552" width="192" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/><text x="662" y="576" class="h">Stirrer</text><text x="662" y="596" class="s">on/off per step</text>
+  <rect x="870" y="434" width="300" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/><text x="884" y="458" class="h">Probe converters</text><text x="884" y="478" class="s">3 × ADS1119, salinity ADC, DS18B20</text>
+  <path class="sg" d="M125,496 V548" marker-end="url(#a)"/><path class="sg" d="M331,496 V548" marker-end="url(#a)"/><path class="sg" d="M537,496 V548" marker-end="url(#a)"/><path class="sg" d="M744,496 V548" marker-end="url(#a)"/>
+
+  <text x="30" y="660" class="sec">STORAGE</text>
+  <rect x="30" y="672" width="250" height="62" rx="8" fill="#fdf1e2" stroke="#c2700f"/><text x="44" y="696" class="h">Factory data</text><text x="44" y="716" class="s">pump, valve, photometer calibration</text>
+  <rect x="300" y="672" width="250" height="62" rx="8" fill="#fdf1e2" stroke="#c2700f"/><text x="314" y="696" class="h">Owner data</text><text x="314" y="716" class="s">Wi-Fi, probe calibrations, schedules</text>
+  <rect x="570" y="672" width="270" height="62" rx="8" fill="#fdf1e2" stroke="#c2700f"/><text x="584" y="696" class="h">Two firmware copies</text><text x="584" y="716" class="s">update one, self-test, else roll back</text>
+  <text x="870" y="700" class="s">A factory reset clears owner data and keeps</text><text x="870" y="716" class="s">factory data, so the unit still works.</text>
+</svg>

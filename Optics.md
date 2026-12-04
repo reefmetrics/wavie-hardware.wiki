@@ -10,7 +10,7 @@ A clear cell, the cuvette, sits between two small boards. On one side is the LED
 
 | Part | Detail |
 |---|---|
-| LEDs | 540 nm (green), 615 nm (orange) and 880 nm (near infrared) |
+| LEDs | 530 nm (green), 615 nm (orange-red) and 880 nm (near infrared); dominant or peak wavelengths from the datasheets |
 | LED driver | AW9523B constant-current driver, with 8-bit brightness control for each LED |
 | Light sensor | TSL2591, with two channels: visible plus infrared, and infrared only |
 | Cell | Up to 3.5 mL |
@@ -38,15 +38,19 @@ Because the reference and the reading are taken through the same cell, with the 
 
 ## The light sensor
 
-The TSL2591 has two channels. The 540 nm and 615 nm readings use the visible-plus-infrared channel; the 880 nm reading uses the infrared-only channel.
+The TSL2591 has two channels. The 530 nm and 615 nm readings use the visible-plus-infrared channel; the 880 nm reading uses the infrared-only channel.
 
-Its sensitivity (gain) and exposure time are adjustable: gain from 1× to 9876×, exposure from 100 to 600 ms. For a test, both are fixed before the reference is taken and kept the same for the reading. Changing gain between the two would add the sensor's own gain error straight into the result.
+Its sensitivity (gain) and exposure time are adjustable: gain in four steps (1×, 25×, 428× and 9876×), exposure from 100 to 600 ms. For a test, both are fixed before the reference is taken and kept the same for the reading. Changing gain between the two would add the sensor's own gain error straight into the result.
 
 ## The LEDs and their driver
 
 The LED driver controls current rather than voltage, which keeps each LED's brightness steadier as it warms. Each LED's brightness is set in firmware, not by choosing a resistor, so it can be trimmed for each unit at calibration and stored with that unit's reference readings.
 
 The driver is wired so the LEDs stay off when the power comes on, until the firmware sets them.
+
+## How good a reading can be
+
+The light path through the printed cell is about 10.5 mm. The sensor's counting is fine enough that it does not limit a reading; LED drift between the reference and the reading is the biggest error, at about 0.004 absorbance per 1 % change in LED output. The working is on [Design calculations](Design-calculations#photometer).
 
 ## Why three wavelengths
 

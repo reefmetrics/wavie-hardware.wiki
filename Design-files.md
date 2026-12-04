@@ -20,6 +20,26 @@ In [`cad/`](https://github.com/reefmetrics/wavie-hardware/tree/main/cad), made i
 | Valve motor (NEMA 17) | `stepperMotor/stepper_motor.FCStd` |
 | Home switch | `limitSwitch/limitswitch.FCStd` |
 
+## Printed parts
+
+The [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) has these 18 parts as STL files, in millimetres.
+
+| STL | What it is |
+|---|---|
+| `wavie-frame.stl` | The frame that holds the three tiers |
+| `wavie-sleeve.stl` | The outer sleeve that slides over the frame |
+| `wavie-base-plate.stl` | The base plate |
+| `wavie-diffuser.stl` | The diffuser over the RGB ring |
+| `wavie-logo-insert.stl`, `wavie-logo-led-bracket.stl` | The crescent logo and the bracket for its backlight |
+| `wavie-valve-body.stl`, `wavie-valve-top.stl` | The rotary pinch valve |
+| `wavie-manifold.stl` | The eight-tube manifold every liquid passes through |
+| `wavie-pump-cover.stl`, `wavie-pump-motor-plate.stl`, `wavie-pump-roller-carrier.stl`, `wavie-pump-roller.stl` | The peristaltic pump head |
+| `wavie-cuvette.stl` | The cell: 10.5 mm square inside, 0.7 mm walls |
+| `wavie-cuvette-holder.stl`, `wavie-cuvette-cap.stl`, `wavie-cuvette-tube-slot.stl` | The holder, cap and tube guide around the cell |
+| `wavie-stirrer-magnet-holder.stl` | Holds the stirring magnet on the stirrer motor |
+
+The manifold is printed in Formlabs Rigid 10K resin for its chemical resistance; see [Parts and links](Parts-and-links). Print settings for the other parts will be added here.
+
 ## Circuit boards
 
 In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as EasyEDA Pro projects (`.epro`). Each file holds the schematic, the board layout and the parts. Import it into [EasyEDA Pro](https://pro.easyeda.com) (free, in the browser) with File → Import → EasyEDA Pro, then export Gerbers, a BOM or anything else you need. KiCad can also import them.

@@ -4,7 +4,7 @@ Six reagents cover five tests: alkalinity, calcium, magnesium, nitrate and phosp
 
 ## Where the chemistry stands
 
-**Reagent formulation has started and is in development.** It is the largest piece of work still ahead. The chemistry is being developed for Wavie's own photometer and its three wavelengths (540, 615 and 880 nm).
+**Reagent formulation has started and is in development.** It is the largest piece of work still ahead. The chemistry is being developed for Wavie's own photometer and its three wavelengths (530, 615 and 880 nm).
 
 ## Bottles
 

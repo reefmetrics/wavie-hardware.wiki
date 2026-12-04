@@ -19,8 +19,8 @@ Every settled number for Wavie in one place. Wavie is in development: anything n
 | Magnesium | Reagent test, by titration | |
 | Nitrate | Reagent test, by colour development | |
 | Phosphate | Reagent test, by colour development | |
-| pH | Probe | Accepted reading range 0–14 |
-| ORP | Probe | Accepted reading range −2,000 to +2,000 mV |
+| pH | Probe | Input range about pH 1.5–12.5 (set by the amplifier gain); a reading at the edge of the range is treated as a fault |
+| ORP | Probe | Input range about −1,000 to +1,000 mV (set by the amplifier gain); a reading at the edge of the range is treated as a fault |
 | Salinity | Conductivity probe | Also shown as specific gravity. Accepted range 0–45 ppt (SG 1.000–1.040) |
 | Temperature | Digital probe | Accepted range 0–50 °C, read to 0.0625 °C |
 | Dissolved oxygen | Probe, sold separately | Accepted reading range 0–25 mg/L, corrected for salinity |
@@ -44,10 +44,10 @@ The reagent chemistry is in development; see [Reagents](Reagents). Probes are re
 
 | | |
 |---|---|
-| Wavelengths | 540 nm, 615 nm and 880 nm LEDs, one on at a time |
+| Wavelengths | 530 nm, 615 nm and 880 nm LEDs, one on at a time |
 | LED driver | AW9523B constant-current, 8-bit brightness per LED |
 | Light sensor | TSL2591, visible-plus-infrared and infrared channels |
-| Sensor gain | 1× to 9876× |
+| Sensor gain | 1×, 25×, 428× or 9876× |
 | Exposure | 100 to 600 ms |
 
 ## Electronics and connections

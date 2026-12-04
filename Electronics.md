@@ -52,15 +52,41 @@ A pH or ORP electrode produces a tiny voltage from a source with enormous resist
 
 ### Why salinity has its own oscillator
 
-A conductivity probe must be driven with alternating current; direct current would damage it. The main board generates that alternating signal itself, and the firmware checks the oscillator is running before it trusts a salinity reading. A stopped oscillator could otherwise produce a believable but wrong value.
+A conductivity probe must be driven with alternating current; direct current would damage it. The main board generates that alternating signal itself, and the firmware is designed to check the oscillator is running before it trusts a salinity reading. A stopped oscillator could otherwise produce a believable but wrong value.
 
 ### Motors
 
 The two stepper drivers share one serial line to the processor. Over it the firmware sets each motor's current precisely and reads back the drivers' temperature warnings, so it can pause before anything overheats. Both motors run in full steps.
 
+### Power budget
+
+Estimated from datasheets: about 2–3 W idle, 12–14 W while a motor runs a test, and about 23 W in the worst case, against the 60 W rating of the power jack. The working is on [Design calculations](Design-calculations#power-budget).
+
+### Cables and pinouts
+
+Read from the board files. Pin 1 is marked on each board.
+
+| Main board | Connector | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Goes to |
+|---|---|---|---|---|---|---|
+| U14 | JST PH, 4-pin (B4B-PH-K-S) | SCL | SDA | +3.3 V | GND | LED array CN1 |
+| U15 | Molex 1724480004, 4-pin | CAN H | CAN L | +24 V | GND | Expansion devices |
+| U7, U9 | JST XH, 4-pin | Coil A | Coil A | Coil B | Coil B | The two stepper motors (U7 from driver U2, U9 from driver U3) |
+| U12 | JST XH, 2-pin | Switch | GND | | | Valve home switch |
+| U13 | JST XH, 2-pin | +5 V | Switched low side | | | Stirrer motor |
+| U35 | JST XH, 3-pin | +5 V | Data (3.3 V) | GND | | RGB board; the level shifter is on the RGB board |
+| U36 | JST XH, 4-pin | +5 V | Red | Green | Blue | Logo backlight, common anode |
+| U24 | 3.5 mm jack | | | | | DS18B20 probe: data, +3.3 V and GND |
+
+| LED array | Connector | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Goes to |
+|---|---|---|---|---|---|---|
+| CN1 | JST SH, 4-pin (Qwiic order) | GND | +3.3 V | SDA | SCL | Main board U14 |
+| CN2 | JST SH, 4-pin (Qwiic order) | GND | +3.3 V | SDA | SCL | TSL2591 light sensor module |
+
+**The main board to LED array cable is not one-to-one.** U14 and CN1 run in opposite order, and they are different connector families (PH at 2.0 mm, SH at 1.0 mm). Wire it pin 1 to pin 4, 2 to 3, 3 to 2 and 4 to 1, so that SCL, SDA, +3.3 V and GND each meet their match. A cable wired straight through would put SCL on ground. CN2 to the light sensor is a standard Qwiic / STEMMA QT cable, wired straight through.
+
 ## The LED array
 
-The photometer's three LEDs (540, 615 and 880 nm) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the main board over I²C and passes the bus on to the light sensor. See [Optics](Optics).
+The photometer's three LEDs (530, 615 and 880 nm) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the main board over I²C and passes the bus on to the light sensor. See [Optics](Optics).
 
 ## The RGB board
 
@@ -70,10 +96,10 @@ A ring of addressable RGB LEDs at the base of the tower, with a level shifter so
 
 Wavie sits beside a tank of salt water, so the electronics are built to survive the odd spill or leak.
 
-- **Potted boards.** The main board and the RGB board are fully potted: coated in a waterproof material that keeps water off the components.
+- **Potted boards.** The main board and the RGB board are designed to be potted: coated in a waterproof material that keeps water off the components. No board has been potted yet; the material, and which areas are left uncovered (the probe inputs, the antenna, USB-C and the motor-driver heatsinks), will be settled on the next build.
 - **Raised main board.** The main board sits above the RGB board in the base, so water pooling under the unit does not reach it.
 - **Splash-resistant sleeve.** The sleeve keeps splashes off the inside.
-- **Short-circuit protection** on the main board.
+- **Current limiting.** The 5 V converter and both motor drivers limit their own current and shut down on a short. There is no fuse on the 24 V input yet; adding one is planned for the next board revision.
 
 Wavie is **not** fully waterproof. Do not submerge it, and place it where it will not sit in standing water for long.
 

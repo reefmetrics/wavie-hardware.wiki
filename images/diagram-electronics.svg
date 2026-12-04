@@ -93,7 +93,7 @@
   <text x="470" y="478" class="sec">ON THE ESP32</text>
   <rect x="470" y="490" width="330" height="62" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
   <text x="484" y="513" class="h">LED array and light sensor</text>
-  <text x="484" y="532" class="t">I2C: AW9523B driving 540 / 615 / 880 nm LEDs;</text>
+  <text x="484" y="532" class="t">I2C: AW9523B driving 530 / 615 / 880 nm LEDs;</text>
   <text x="484" y="547" class="s">the bus passes on to the TSL2591</text>
   <rect x="470" y="564" width="330" height="48" rx="8" fill="#f5f8fa" stroke="#d3dae2"/>
   <text x="484" y="586" class="h">Temperature</text><text x="590" y="586" class="t">DS18B20, 1-Wire, 3.5 mm jack</text>
