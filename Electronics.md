@@ -60,7 +60,7 @@ The two stepper drivers share one serial line to the processor. Over it the firm
 
 ### I²C addresses
 
-Everything below shares the processor's one I²C bus. The isolators pass the bus straight through, so the three probe converters must each have their own address. On V0.1 they did not, and fixing that address conflict was one of the V0.2 changes. Each ADS1119 is now set by tying its A0 and A1 pins on the isolated side:
+Everything below shares the processor's one I²C bus. The isolators pass the bus straight through, so every device, including the three probe converters, needs its own address. Fixing an I²C address conflict found on V0.1 was one of the V0.2 changes. Each ADS1119 is now set by tying its A0 and A1 pins on the isolated side:
 
 | Device | Address | Set by |
 |---|---|---|

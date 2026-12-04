@@ -98,7 +98,7 @@ The printed chassis came together, and the first custom boards came back from th
 
 ## Now
 
-The first main board (V0.1) did its job: bench testing validated its functions and showed what needed to change, including an I²C address conflict between the probe converters that V0.2 fixes. The revised V0.2 boards are designed and published, and bare boards and a solder stencil have been made. They are not yet assembled.
+The first main board (V0.1) did its job: bench testing validated its functions and showed what needed to change, including an I²C address conflict that V0.2 fixes. The revised V0.2 boards are designed and published, and bare boards and a solder stencil have been made. They are not yet assembled.
 
 Wavie is in development, and the Wavie Beta Kit is open for [pre-order](https://www.reef-metrics.com/#beta-kit). Progress is posted on [Discord](https://discord.gg/4rHbTdAK5G).
 
