@@ -58,6 +58,17 @@ A conductivity probe must be driven with alternating current; direct current wou
 
 The two stepper drivers share one serial line to the processor. Over it the firmware sets each motor's current precisely and reads back the drivers' temperature warnings, so it can pause before anything overheats. Both motors run in full steps.
 
+### I²C addresses
+
+Everything below shares the processor's one I²C bus. The isolators pass the bus straight through, so the three probe converters must each have their own address. On V0.1 they did not, and fixing that address conflict was one of the V0.2 changes. Each ADS1119 is now set by tying its A0 and A1 pins on the isolated side:
+
+| Device | Address | Set by |
+|---|---|---|
+| pH converter (ADS1119, U27) | 0x40 | A0 and A1 to ground |
+| ORP and dissolved oxygen converters (ADS1119, U30 and U33) | 0x41 and 0x44 | One address pin each tied to the isolated +5 V |
+| Light sensor (TSL2591) | 0x29 | Fixed |
+| LED driver (AW9523B, on the LED array) | in 0x58 to 0x5B | Address pins on the LED array |
+
 ### Power budget
 
 Estimated from datasheets: about 2–3 W idle, 12–14 W while a motor runs a test, and about 23 W in the worst case, against the 60 W rating of the power jack. The working is on [Design calculations](Design-calculations#power-budget).
