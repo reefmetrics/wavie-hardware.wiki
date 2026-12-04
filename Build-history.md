@@ -94,11 +94,11 @@ The printed chassis came together, and the first custom boards came back from th
 
 <img src="images/photo-mainboard.jpg" alt="An earlier main board design with its four BNC probe sockets" width="480">
 
-*An earlier main board design, whose functions have been validated on the bench. The latest revision has not been manufactured yet; it will be ordered once the project is funded.*
+*The first main board, V0.1, whose functions have been validated on the bench. Bare boards for the revised V0.2 design have been made but are not yet assembled.*
 
 ## Now
 
-The first main board did its job: bench testing validated its functions and showed what needed to change. The revised boards are designed and published, and will be built once funding allows.
+The first main board (V0.1) did its job: bench testing validated its functions and showed what needed to change. The revised V0.2 boards are designed and published, and bare boards and a solder stencil have been made. They are not yet assembled.
 
 Wavie is in development, and the Wavie Beta Kit is open for [pre-order](https://www.reef-metrics.com/#beta-kit). Progress is posted on [Discord](https://discord.gg/4rHbTdAK5G).
 

@@ -40,7 +40,7 @@ What this shows: the step size is 10 to 100 times finer than a reef keeper needs
 
 ### Light path
 
-The printed cell in the V0.1 release (`wavie-cuvette.stl`) has a **10.5 mm square inside**, with 0.7 mm walls and a 0.5 mm floor. 3.5 mL fills it to about 32 mm. The light path through the sample is therefore about **1.05 cm**.
+The printed cell in the V0.2 design release (`wavie-cuvette.stl`) has a **10.5 mm square inside**, with 0.7 mm walls and a 0.5 mm floor. 3.5 mL fills it to about 32 mm. The light path through the sample is therefore about **1.05 cm**.
 
 ### LEDs
 
@@ -83,7 +83,7 @@ LEDs are not single wavelengths: each emits over a band roughly 20 to 50 nm wide
 
 ## Probe front ends
 
-Read from the main board V0.1 schematic.
+Read from the main board V0.2 schematic.
 
 | Channel | Amplifier | Gain | Input range | One ADC count |
 |---|---|---|---|---|

@@ -17,7 +17,7 @@ The boards are designed in the open. Their schematics and layouts are in the [de
 
 <img src="images/photo-mainboard.jpg" alt="An earlier main board on the bench: the ESP32-S3 module, USB-C, the barrel power jack, the CAN connector, the 3.5 mm temperature jack, two motor drivers with heatsinks and four BNC probe sockets" width="640">
 
-*An earlier main board design, whose functions have been validated on the bench. The latest revision, shown in the render above, has not been manufactured yet; it will be ordered once the project is funded.*
+*The first main board, V0.1, whose functions have been validated on the bench. The render above is V0.2; bare V0.2 boards have been made but are not yet assembled.*
 
 | | |
 |---|---|
@@ -35,7 +35,7 @@ The boards are designed in the open. Their schematics and layouts are in the [de
 
 <img src="images/diagram-electronics.svg" alt="Block diagram of the main board: 24 V feeds the stepper drivers, the CAN connector and a buck converter to 5 V; 3.3 V for the logic comes from 5 V; three isolators each make an isolated 5 V supply and carry I2C for the pH, ORP and dissolved oxygen channels" width="900">
 
-*The main board V0.1, drawn from its schematic. 24 V feeds the stepper drivers, the CAN connector and the buck converter; everything else runs from 5 V or 3.3 V, and each isolated probe channel gets its own supply from its ADM3260.*
+*The main board V0.2, drawn from its schematic. 24 V feeds the stepper drivers, the CAN connector and the buck converter; everything else runs from 5 V or 3.3 V, and each isolated probe channel gets its own supply from its ADM3260.*
 
 ### Connections at the back
 
@@ -69,7 +69,7 @@ Read from the board files. Pin 1 is marked on each board.
 | Main board | Connector | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Goes to |
 |---|---|---|---|---|---|---|
 | U14 | JST PH, 4-pin (B4B-PH-K-S) | SCL | SDA | +3.3 V | GND | LED array CN1 |
-| U15 | Molex 1724480004, 4-pin | CAN H | CAN L | +24 V | GND | Expansion devices |
+| U15 | Molex 1724480004, 4-pin | CAN H | CAN L | +24 V | GND | Expansion devices. EasyEDA shows its second set of pads as three unrouted connections; they are left unjoined on purpose |
 | U7, U9 | JST XH, 4-pin | Coil A | Coil A | Coil B | Coil B | The two stepper motors (U7 from driver U2, U9 from driver U3) |
 | U12 | JST XH, 2-pin | Switch | GND | | | Valve home switch |
 | U13 | JST XH, 2-pin | +5 V | Switched low side | | | Stirrer motor |

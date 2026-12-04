@@ -18,7 +18,7 @@
   <rect width="1200" height="800" fill="#ffffff"/>
 
   <text x="30" y="38" class="h" style="font-size:20px">Wavie main board: block diagram and power tree</text>
-  <text x="30" y="60" class="s">Orange lines carry power, grey lines carry signals. Drawn from the V0.1 schematic.</text>
+  <text x="30" y="60" class="s">Orange lines carry power, grey lines carry signals. Drawn from the V0.2 schematic.</text>
 
   <!-- POWER column -->
   <text x="30" y="98" class="sec">POWER</text>
@@ -110,5 +110,5 @@
   <path class="sg" d="M820,588 V648 H804" marker-end="url(#a)"/>
   <path class="sg" d="M820,648 V708 H804" marker-end="url(#a)"/>
 
-  <text x="30" y="780" class="s">Source: main board V0.1 in github.com/reefmetrics/wavie-hardware (pcb/main-board). V0.1 is the revised design and has not been built yet.</text>
+  <text x="30" y="780" class="s">Source: main board V0.2 in github.com/reefmetrics/wavie-hardware (pcb). Bare V0.2 boards have been made; not yet assembled.</text>
 </svg>

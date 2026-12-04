@@ -2,7 +2,7 @@
 
 Wavie's hardware design files are published in the [wavie-hardware repository](https://github.com/reefmetrics/wavie-hardware). They are pre-release designs: they show Wavie as it is being built and will change before Beta Kits ship.
 
-**Downloads:** the [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) bundles the 18 printable parts as STL files, a BOM (CSV) for each board with LCSC part numbers, Gerber and drill files for each board, the schematics as PDFs, and the three EasyEDA Pro projects.
+**Downloads:** the [V0.2 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.2-design) bundles the 18 printable parts as STL files, a BOM (CSV) for each board with LCSC part numbers, Gerber and drill files for each board, the schematics as PDFs, and the EasyEDA Pro project.
 
 ## Mechanical CAD
 
@@ -22,7 +22,7 @@ In [`cad/`](https://github.com/reefmetrics/wavie-hardware/tree/main/cad), made i
 
 ## Printed parts
 
-The [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) has these 18 parts as STL files, in millimetres.
+The [V0.2 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.2-design) has these 18 parts as STL files, in millimetres.
 
 | STL | What it is |
 |---|---|
@@ -49,13 +49,13 @@ The 14 parts in that order cost about $16.50 to print, before shipping. The diff
 
 ## Circuit boards
 
-In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as EasyEDA Pro projects (`.epro`). Each file holds the schematic, the board layout and the parts. Import it into [EasyEDA Pro](https://pro.easyeda.com) (free, in the browser) with File → Import → EasyEDA Pro, then export Gerbers, a BOM or anything else you need. KiCad can also import them.
+In [`pcb/`](https://github.com/reefmetrics/wavie-hardware/tree/main/pcb), as one EasyEDA Pro project, `wavie-v0.2.epro`, which holds the schematic, board layout and parts of all three boards. Import it into [EasyEDA Pro](https://pro.easyeda.com) (free, in the browser) with File → Import → EasyEDA Pro, then export Gerbers, a BOM or anything else you need. KiCad can also import them.
 
-| Board | Folder |
-|---|---|
-| Main board (V0.1) | `main-board/` |
-| LED array | `led-array/` |
-| RGB board | `rgb-board/` |
+| Board | Layers | Size |
+|---|---|---|
+| Main board (V0.2) | 4 | 70 × 70 mm |
+| LED array | 2 | 25.4 × 20 mm |
+| RGB board | 2 | about 89 × 89 mm |
 
 ### View them online
 

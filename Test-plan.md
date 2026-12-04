@@ -1,8 +1,8 @@
 # Test plan
 
-How each part of Wavie will be checked once the V0.1 boards are built, and what counts as a pass. **These are targets, not results.** Nothing on this page has been run on the V0.1 hardware yet. Results will be added here, with dates, as each test is done.
+How each part of Wavie will be checked once the V0.2 boards are assembled, and what counts as a pass. **These are targets, not results.** Nothing on this page has been run on the V0.2 hardware yet. Results will be added here, with dates, as each test is done.
 
-Some of these were partly done on the first main board and the early prototypes (see [Build history](Build-history)): bring-up of the main board, pump calibration by weight, and an optical bench test with cuvettes.
+Some of these were partly done on the first main board (V0.1) and the early prototypes (see [Build history](Build-history)): bring-up of the main board, pump calibration by weight, and an optical bench test with cuvettes.
 
 ## 1. Board bring-up
 
