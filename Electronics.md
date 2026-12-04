@@ -65,7 +65,8 @@ Everything below shares the processor's one I²C bus. The isolators pass the bus
 | Device | Address | Set by |
 |---|---|---|
 | pH converter (ADS1119, U27) | 0x40 | A0 and A1 to ground |
-| ORP and dissolved oxygen converters (ADS1119, U30 and U33) | 0x41 and 0x44 | One address pin each tied to the isolated +5 V |
+| ORP converter (ADS1119, U30) | 0x41 | A0 to the isolated +5 V, A1 to ground |
+| Dissolved oxygen converter (ADS1119, U33) | 0x44 | A1 to the isolated +5 V, A0 to ground |
 | Light sensor (TSL2591) | 0x29 | Fixed |
 | LED driver (AW9523B, on the LED array) | in 0x58 to 0x5B | Address pins on the LED array |
 

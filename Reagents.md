@@ -4,7 +4,9 @@ Six reagents cover five tests: alkalinity, calcium, magnesium, nitrate and phosp
 
 ## Where the chemistry stands
 
-**Reagent formulation has started and is in development.** It is the largest piece of work still ahead. The chemistry is being developed for Wavie's own photometer and its three wavelengths (530, 615 and 880 nm).
+**The reagent chemistry is designed on paper and has not yet been bench-tested.** It is the largest piece of work still ahead. It is designed for Wavie's own photometer and its three wavelengths (530, 615 and 880 nm).
+
+The methods are published in the repository: the reaction for each test, the reagent lines, the volumes, the wavelengths and the expected accuracy, in [chemistry/README.md](https://github.com/reefmetrics/wavie-hardware/blob/main/chemistry/README.md). A [design review](https://github.com/reefmetrics/wavie-hardware/blob/main/chemistry/REVIEW.md) lists what must be resolved or measured before the first batch is made.
 
 ## Bottles
 
@@ -29,4 +31,4 @@ The [Pre-order Terms](https://www.reef-metrics.com/terms) are the full statement
 
 ## Will the formulations be published?
 
-Yes. The chemistry is still in development, and the formulations will be published. No make-your-own guide is planned, since several of the chemicals are hard to source. ReefMetrics will sell ready-made reagents as a subscription, which is what funds the project, but Wavie is not meant to be locked to it. No date is set.
+Yes. The methods are published now; the exact formulations will be published once the chemistry has been tested. No make-your-own guide is planned, since several of the chemicals are hard to source. ReefMetrics will sell ready-made reagents as a subscription, which is what funds the project, but Wavie is not meant to be locked to it. No date is set.
