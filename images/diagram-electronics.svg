@@ -53,7 +53,7 @@
 
   <!-- motor UART -->
   <path class="sg" d="M470,395 H360 V461 H244" marker-end="url(#a)"/>
-  <text x="372" y="452" class="s">UART (current, temp warnings)</text>
+  <text x="252" y="438" class="s">UART: current,</text><text x="252" y="453" class="s">temp warnings</text>
   <path class="sg" d="M470,402 H380 V543 H244" marker-end="url(#a)"/>
   <text x="388" y="534" class="s">CAN TX/RX</text>
 
