@@ -2,7 +2,7 @@
 
 Wavie is being developed for reef aquariums, but the same job, testing reef water often and keeping a record, is needed in places that work to protect and restore coral reefs. This page sets out where Wavie could help and what would need to happen first.
 
-<img src="images/diagram-use-cases.jpg" alt="Four intended uses for Wavie: coral nurseries, coral aquaculture, research and teaching" width="900">
+<img src="images/diagram-use-cases.jpg" alt="Where Wavie could help coral reefs: A, coral nurseries for restoration; B, coral aquaculture; C, research; D, teaching" width="900">
 
 > **Status: intended uses only.** Wavie has not been tested in any nursery, farm or laboratory, and its accuracy has not yet been measured (see the [Test plan](Test-plan)). None of the uses below is supported yet.
 
