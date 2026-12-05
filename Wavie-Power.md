@@ -44,6 +44,6 @@ These features are planned and have not been built.
 
 ## Design files
 
-The schematic and the board layout are in the EasyEDA project on [OSHWLab](https://oshwlab.com/fatguy1216/wavie-v0-2), as the fourth board ("Wavie Power") alongside Wavie's three boards. The layout is **unfinished**: the parts are placed but the board is not routed. It is shared so the design can be followed as it develops, not built from.
+The schematic and the board layout are in the EasyEDA project on [OSHWLab](https://oshwlab.com/fatguy1216/wavie-v0-2), as the fourth board ("Wavie Power") alongside Wavie's three boards. The layout is **unfinished**: the parts are placed, but most connections are not yet routed. It is shared so the design can be followed as it develops, not built from.
 
 See also [Wavie Dose](Wavie-Dose) and [Expansion](Expansion).
