@@ -36,6 +36,7 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 - [Reagents](Reagents): what they do, the subscription, and the launch offer
 - [Software and app](Software-and-app)
 - [Expansion](Expansion): the CAN bus
+- [Uses beyond the home tank](Uses-beyond-the-home-tank): coral nurseries, coral farms, research and teaching
 
 ## In development
 

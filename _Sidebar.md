@@ -18,6 +18,7 @@
 - [Reagents](Reagents)
 - [Software and app](Software-and-app)
 - [Expansion](Expansion)
+- [Uses beyond the home tank](Uses-beyond-the-home-tank)
 
 **In development**
 - [Wavie Power](Wavie-Power)
