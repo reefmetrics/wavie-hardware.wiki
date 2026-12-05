@@ -54,6 +54,37 @@ The valve motor only needs power while it turns. Between moves its current is tu
 
 The manifold is the circular part the eight tubes connect to, and every liquid passes through it, so its material matters. It is printed in **Formlabs Rigid 10K** resin, chosen for its chemical compatibility. The pinch valve works on the tubes around it, opening one at a time.
 
+### Manifold material and the reagents
+
+Formlabs publishes chemical resistance data for Rigid 10K in its [technical data sheet](https://formlabs.com/store/materials/rigid-10k-resin/) (FLRG1001, rev. 01) and on its [solvent compatibility page](https://formlabs.com/support/solvent-compatibility/). Each figure is the weight a printed, post-cured 1 cm cube gains after 24 hours immersed in the liquid; a small gain means the liquid barely gets into the material. The figures relevant to Wavie:
+
+| Liquid tested by Formlabs | 24 h weight gain |
+|---|---|
+| Water | under 0.1 % |
+| Salt water (3.5 % NaCl) | 0.1 % |
+| Acetic acid 5 % | under 0.1 % |
+| Strong acid (concentrated HCl) | 0.2 % |
+| Sodium hydroxide solution (0.025 %, pH 10) | 0.1 % |
+| Hydrogen peroxide 3 % | under 0.1 % |
+| Bleach (about 5 % NaOCl) | 0.1 % |
+
+For comparison, Formlabs reports gains of up to 0.6 % for Rigid 10K in its harshest test liquids, while many other resins on the same page gain far more, some over 50 %.
+
+How each liquid in Wavie compares with that data:
+
+| Liquid in Wavie | Nearest tested liquid | What the data shows |
+|---|---|---|
+| Tank water, standards and rinses | Salt water, water | Covered: 0.1 % or less |
+| Alkalinity titrant, nitrate colour reagent (dilute acids) | Acetic acid 5 %, concentrated HCl | Covered: far milder than concentrated HCl, which gains 0.2 % |
+| Phosphate reagent (about 1 M sulfuric acid) | Concentrated HCl | Covered by the same comparison |
+| Magnesium titrant (pH about 9.8) | Sodium hydroxide at pH 10 | Covered: 0.1 % |
+| Nitrate reductant (pH about 10, with hydrazine) | Sodium hydroxide at pH 10, hydrogen peroxide | The pH is covered; hydrazine itself was not tested |
+| **Calcium titrant (strongly alkaline, well above pH 13)** | Sodium hydroxide at pH 10 | **Not covered.** Strong alkali is harder on acrylic-type resins and on glass filler than anything in the table |
+
+So the published data supports the manifold for every liquid except the calcium titrant, and for hydrazine it covers the pH but not the chemical. The data is also a 24-hour screen, whereas the manifold will be wet for months. The manifold is therefore checked with Wavie's own reagents before any reagent is run in a unit: the **manifold soak test** in the [test plan](Test-plan#9-materials). If the calcium line fails it, the fix is that line's channel (a liner, or a different material for the manifold), not a change to the valve or the chemistry.
+
+The other wetted parts are the Norprene tubing, the HDPE bottles and the cell. Norprene and HDPE are generally rated for dilute acids and alkalis; the cell's printed resin is checked in the same soak test.
+
 ## The pump
 
 <img src="images/render-pump.jpg" alt="Render of the peristaltic pump, exploded: the NEMA 11 motor, the mount, the roller carrier with its rollers, and the clear pump head" width="640">

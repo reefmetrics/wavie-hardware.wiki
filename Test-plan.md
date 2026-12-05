@@ -75,6 +75,16 @@ Each failure in the [safety analysis](Safety-analysis) is caused on purpose, and
 | Soak | 72 h of tests every 2 h on a running tank | No leaks, no faults, results stable |
 | Energy | Log input power over the 72 h | Recorded and published |
 
+## 9. Materials
+
+Every wetted printed part is checked against Wavie's own reagents before any reagent runs in a unit. See [Fluid path](Fluid-path#manifold-material-and-the-reagents) for the published resin data this test confirms.
+
+| Check | Method | Pass |
+|---|---|---|
+| Manifold soak | Printed and post-cured Rigid 10K coupons and one complete manifold, immersed in each of the six reagents, tank water and treated waste: 28 days at room temperature, and 14 days at 40 °C | Weight change ≤ 0.5 %; no cracking, softening, swelling or surface loss; port bores within ±0.05 mm; the manifold passes the valve cross-leak and hold-off checks afterwards |
+| Cell soak | Cell coupons in the same liquids for 28 days | As above, and light transmission at each LED within 2 % of a new coupon |
+| Calcium line, extended | Continue the calcium titrant soak to 6 months, checking monthly | As above at each check |
+
 ---
 
 See also: [Design calculations](Design-calculations), [Safety analysis](Safety-analysis).
