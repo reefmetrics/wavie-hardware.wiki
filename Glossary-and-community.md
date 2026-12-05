@@ -25,7 +25,7 @@
 | **Specific gravity (SG)** | Salinity expressed as the water's density compared with fresh water; around 1.026 for a reef |
 | **Stepper motor** | A motor that turns in exact steps, so Wavie knows precisely how far it has moved |
 | **Titration** | Adding a reagent in small steps until the colour changes; the amount needed gives the result |
-| **Wavelength** | The colour of light, measured in nanometres (nm). Wavie uses 530, 615 and 880 nm |
+| **Wavelength** | The colour of light, measured in nanometres (nm). Wavie uses 540, 615 and 880 nm |
 
 ## Community
 

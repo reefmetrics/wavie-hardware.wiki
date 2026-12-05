@@ -31,11 +31,11 @@ The boards are designed in the open. Their schematics and layouts are in the [de
 | USB | USB-C through a USB-to-serial chip, for recovery and development |
 | Power | 24 V DC in, regulated on the board to 5 V and 3.3 V |
 
-### Block diagram and power tree
+### System block diagram
 
-<img src="images/diagram-electronics.svg" alt="Block diagram of the main board: 24 V feeds the stepper drivers, the CAN connector and a buck converter to 5 V; 3.3 V for the logic comes from 5 V; three isolators each make an isolated 5 V supply and carry I2C for the pH, ORP and dissolved oxygen channels" width="900">
+<img src="images/diagram-electronics.svg" alt="System block diagram: a 24 V supply feeds the main board, which makes 5 V and 3.3 V; the ESP32-S3 connects to the USB-serial chip, CAN, the temperature probe, two stepper drivers, the stirrer, the home switch, the RGB ring and the logo light; an I2C bus runs to the LED array with its light sensor and to three isolated probe channels; salinity is read by the ESP32 ADC; the probes plug into two dual BNC connectors" width="1000">
 
-*The main board V0.2, drawn from its schematic. 24 V feeds the stepper drivers, the CAN connector and the buck converter; everything else runs from 5 V or 3.3 V, and each isolated probe channel gets its own supply from its ADM3260.*
+*The V0.2 electronics: the main board, the LED array, the RGB board and the parts that plug into them, drawn from the V0.2 board files. 24 V feeds the stepper drivers, the CAN connector and the buck converter; everything else runs from 5 V or 3.3 V, and each isolated probe channel gets its own supply from its ADM3260.*
 
 ### Connections at the back
 
@@ -98,7 +98,7 @@ Read from the board files. Pin 1 is marked on each board.
 
 ## The LED array
 
-The photometer's three LEDs (530, 615 and 880 nm) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the main board over I²C and passes the bus on to the light sensor. See [Optics](Optics).
+The photometer's three LEDs (540, 615 and 880 nm; the green LED in the current BOM is 530 nm and is to be replaced) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the main board over I²C and passes the bus on to the light sensor. See [Optics](Optics).
 
 ## The RGB board
 

@@ -46,7 +46,7 @@ The printed cell in the V0.2 design release (`wavie-cuvette.stl`) has a **10.5 m
 
 | LED | Part | Wavelength (datasheet) | Used for |
 |---|---|---|---|
-| Green | OSRAM LT Q39G | 530 nm dominant, 525 nm peak | Visible colour changes |
+| Green | OSRAM LT Q39G (to be replaced) | 530 nm dominant, 525 nm peak. The design target is 540 nm, near the nitrate dye's peak | Visible colour changes, nitrate |
 | Orange-red | ROHM SML-D14U2WT86A | 615 nm | Visible colour changes |
 | Near infrared | SunLED XZTHI53W | 880 nm peak | Colours that absorb beyond the visible |
 

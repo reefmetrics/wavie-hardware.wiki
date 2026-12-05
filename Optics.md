@@ -10,7 +10,7 @@ A clear cell, the cuvette, sits between two small boards. On one side is the LED
 
 | Part | Detail |
 |---|---|
-| LEDs | 530 nm (green), 615 nm (orange-red) and 880 nm (near infrared); dominant or peak wavelengths from the datasheets |
+| LEDs | 540 nm (green), 615 nm (orange-red) and 880 nm (near infrared). The green target of 540 nm is set by the reagent chemistry; the green LED in the current BOM is 530 nm and is to be replaced |
 | LED driver | AW9523B constant-current driver, with 8-bit brightness control for each LED |
 | Light sensor | TSL2591, with two channels: visible plus infrared, and infrared only |
 | Cell | Up to 3.5 mL |
@@ -38,7 +38,7 @@ Because the reference and the reading are taken through the same cell, with the 
 
 ## The light sensor
 
-The TSL2591 has two channels. The 530 nm and 615 nm readings use the visible-plus-infrared channel; the 880 nm reading uses the infrared-only channel.
+The TSL2591 has two channels. The 540 nm and 615 nm readings use the visible-plus-infrared channel; the 880 nm reading uses the infrared-only channel.
 
 Its sensitivity (gain) and exposure time are adjustable: gain in four steps (1×, 25×, 428× and 9876×), exposure from 100 to 600 ms. For a test, both are fixed before the reference is taken and kept the same for the reading. Changing gain between the two would add the sensor's own gain error straight into the result.
 
