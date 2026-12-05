@@ -39,6 +39,8 @@ The reagent chemistry is in development; see [Reagents](Reagents). Probes are re
 | Tubing | Norprene |
 | Cell | Up to 3.5 mL, enforced by the firmware |
 | Reagent bottles | 6 × 5 oz (150 mL) HDPE, plus a separate waste bottle |
+| Reagent refill | 82 full sets of tests, replaced after 82 sets or 28 days, whichever comes first (design figures, not yet measured) |
+| Minimum test frequency | Three full sets of reagent tests a day, one every 8 hours, while reagents are installed |
 
 ## Photometer
 

@@ -12,6 +12,8 @@ The methods are published in the repository: the reaction for each test, the rea
 
 The Beta Kit ships with six reagent bottles. They are 5 oz (150 mL) natural HDPE wide-mouth oblong bottles with 38/400 caps, and they stand in a tray either side of Wavie. Each bottle feeds one port of the [rotary valve](Fluid-path). Test waste goes to its own separate bottle, never back to the tank.
 
+A refill is designed to last 82 full sets of tests, and bottles are replaced after 82 sets or 28 days, whichever comes first. To use each refill within that 28-day life, Wavie runs at least three full sets of tests a day (one every 8 hours) while reagents are installed. These are design figures; they will be confirmed by the [test plan](Test-plan).
+
 Wavie has no level sensors in the bottles. It keeps a running estimate of each bottle and the waste bottle from what it has pumped, and you can correct the estimate whenever you refill or empty one.
 
 ## The reagent subscription

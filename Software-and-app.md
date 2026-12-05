@@ -6,7 +6,7 @@ The software is still being built. This page covers what has been decided about 
 
 The firmware on the main board will:
 
-- run tests on a schedule you choose;
+- run tests on a schedule you choose, with at least three full sets of reagent tests a day (one every 8 hours) while reagents are installed, so that each refill is used within its 28-day life (see [Reagents](Reagents));
 - read the probes continuously;
 - guide calibration of the pump, the photometer and each probe;
 - check the instrument at start-up, empty the cell and home the valve before accepting any command;
