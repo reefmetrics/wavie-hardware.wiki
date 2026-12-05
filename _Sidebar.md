@@ -19,6 +19,7 @@
 - [Software and app](Software-and-app)
 - [Expansion](Expansion)
 - [Uses beyond the home tank](Uses-beyond-the-home-tank)
+- [Possible future tests](Possible-future-tests)
 
 **In development**
 - [Wavie Power](Wavie-Power)

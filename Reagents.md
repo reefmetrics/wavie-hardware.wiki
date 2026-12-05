@@ -6,7 +6,7 @@ Six reagents cover five tests: alkalinity, calcium, magnesium, nitrate and phosp
 
 **The reagent chemistry is designed on paper and has not yet been bench-tested.** It is the largest piece of work still ahead. It is designed for Wavie's own photometer and its three LEDs (green, 615 nm and 880 nm).
 
-The methods are published in the repository: the reaction for each test, the reagent lines, the volumes, the wavelengths and the expected accuracy, in [chemistry/README.md](https://github.com/reefmetrics/wavie-hardware/blob/main/chemistry/README.md). A [design review](https://github.com/reefmetrics/wavie-hardware/blob/main/chemistry/REVIEW.md) lists what must be resolved or measured before the first batch is made.
+The methods are published in the repository: the reaction for each test, the reagent lines, the volumes, the wavelengths and the expected accuracy, in [chemistry/README.md](https://github.com/reefmetrics/wavie-hardware/blob/main/chemistry/README.md). More tests, such as strontium, potassium or silicate, may be added later; [Possible future tests](Possible-future-tests) shows which ones the current hardware could support. A [design review](https://github.com/reefmetrics/wavie-hardware/blob/main/chemistry/REVIEW.md) lists what must be resolved or measured before the first batch is made.
 
 ## Bottles
 

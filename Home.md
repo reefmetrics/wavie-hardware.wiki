@@ -37,6 +37,7 @@ This wiki explains how Wavie works, part by part, in more detail than [the websi
 - [Software and app](Software-and-app)
 - [Expansion](Expansion): the CAN bus
 - [Uses beyond the home tank](Uses-beyond-the-home-tank): coral nurseries, coral farms, research and teaching
+- [Possible future tests](Possible-future-tests): strontium, potassium, silicate and others, and what the hardware could support
 
 ## In development
 
