@@ -98,7 +98,7 @@ Read from the board files. Pin 1 is marked on each board.
 
 ## The LED array
 
-The photometer's three LEDs (540, 615 and 880 nm; the green LED in the current BOM is 530 nm and is to be replaced) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the main board over I²C and passes the bus on to the light sensor. See [Optics](Optics).
+The photometer's three LEDs (green, 615 nm and 880 nm; see [Optics](Optics) for the green LED's wavelength group) and an AW9523B constant-current driver, which sets each LED's brightness in 256 steps. It connects to the main board over I²C and passes the bus on to the light sensor. See [Optics](Optics).
 
 ## The RGB board
 

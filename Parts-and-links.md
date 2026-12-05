@@ -15,7 +15,7 @@ The main bought-in components in Wavie, with where to find them. Links go to the
 | Part | What it is | Link |
 |---|---|---|
 | Light sensor | TSL2591 high dynamic range light sensor breakout, I²C | [Adafruit](https://www.adafruit.com/product/1980) |
-| Photometer LEDs | Green (540 nm target; the current part, OSRAM LT Q39G, is 530 nm and is to be replaced), 615 nm ROHM SML-D14U2WT86A, 880 nm SunLED XZTHI53W (all 0603, on the LED array) | LCSC C2900033, C5336696, C6759194 |
+| Photometer LEDs | Green: OSRAM LT Q39G on V0.2, to be replaced on the next LED array by the OSRAM LT Q99G.01-R2T1-25-1 (LCSC C26633040) in wavelength group 5, 535–540 nm dominant, 615 nm ROHM SML-D14U2WT86A, 880 nm SunLED XZTHI53W (all 0603, on the LED array) | LCSC C2900033, C5336696, C6759194 |
 | Temperature probe | Waterproof DS18B20 with a TRS (3.5 mm) plug | [Alibaba](https://www.alibaba.com/product-detail/Waterproof-TRS-Connector-DS18B20-Sensor_60520437837.html) |
 | pH and ORP probes | BNC electrodes | [AliExpress](https://www.aliexpress.us/item/3256807388371157.html) |
 | Conductivity probe | For salinity, BNC | [AliExpress](https://www.aliexpress.us/item/2251832658856268.html) |

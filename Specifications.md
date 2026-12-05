@@ -44,7 +44,7 @@ The reagent chemistry is in development; see [Reagents](Reagents). Probes are re
 
 | | |
 |---|---|
-| Wavelengths | 540 nm, 615 nm and 880 nm LEDs, one on at a time |
+| Wavelengths | Green (535–540 nm dominant), 615 nm and 880 nm LEDs, one on at a time |
 | LED driver | AW9523B constant-current, 8-bit brightness per LED |
 | Light sensor | TSL2591, visible-plus-infrared and infrared channels |
 | Sensor gain | 1×, 25×, 428× or 9876× |

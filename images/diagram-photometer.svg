@@ -9,7 +9,7 @@
   <circle cx="110" cy="205" r="9" fill="#f09a3e"/>
   <circle cx="110" cy="250" r="9" fill="#8c4a4a"/>
   <g font-size="13" fill="#e6edf3">
-    <text x="20" y="164">540 nm</text>
+    <text x="20" y="164">green</text>
     <text x="20" y="209">615 nm</text>
     <text x="20" y="254">880 nm</text>
   </g>

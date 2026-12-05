@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" width="1800" height="1200" font-family="Helvetica, Arial, sans-serif">
   <title>Wavie electronics: system block diagram (V0.2)</title>
-  <desc>A 24 V supply feeds the main board, where a TPS54360 buck makes 5 V and an AMS1117 makes 3.3 V. An ESP32-S3 connects to a CP2102 USB-serial chip, a CAN transceiver, a DS18B20 temperature input, two TMC2209 stepper drivers for the valve and pump, a stirrer MOSFET, the valve home switch, the RGB ring and the logo light. An I2C bus runs to the LED array board (AW9523B driving 540, 615 and 880 nm LEDs, with a TSL2591 light sensor) and to three isolated probe channels for pH, ORP and dissolved oxygen, each with its own ADS1119 and ADM3260. Salinity is measured by AC conductivity and read by the ESP32 ADC. The probes plug into two dual BNC connectors.</desc>
+  <desc>A 24 V supply feeds the main board, where a TPS54360 buck makes 5 V and an AMS1117 makes 3.3 V. An ESP32-S3 connects to a CP2102 USB-serial chip, a CAN transceiver, a DS18B20 temperature input, two TMC2209 stepper drivers for the valve and pump, a stirrer MOSFET, the valve home switch, the RGB ring and the logo light. An I2C bus runs to the LED array board (AW9523B driving green, 615 and 880 nm LEDs, with a TSL2591 light sensor) and to three isolated probe channels for pH, ORP and dissolved oxygen, each with its own ADS1119 and ADM3260. Salinity is measured by AC conductivity and read by the ESP32 ADC. The probes plug into two dual BNC connectors.</desc>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6675"/></marker>
     <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2700f"/></marker>
@@ -166,7 +166,7 @@
   <text x="1414" y="782" class="h" text-anchor="start">LED array board</text>
   <text x="1414" y="801" class="s" text-anchor="start">AW9523B LED driver, I²C 0x58 to 0x5B</text>
   <text x="1414" y="818" class="s" text-anchor="start">TPS60150 charge pump: 3.3 V to 5 V</text>
-  <text x="1414" y="835" class="s" text-anchor="start">LEDs: 540 nm green, 615 nm, 880 nm</text>
+  <text x="1414" y="835" class="s" text-anchor="start">LEDs: green (535–540 nm), 615, 880 nm</text>
   <text x="1414" y="852" class="s" text-anchor="start">25.4 × 20 mm, 2 layers</text>
   <rect x="1717" y="768" width="45" height="18" rx="9" fill="#c2700f"/>
   <text x="1739.5" y="781" class="tag" text-anchor="middle">3.3 V</text>
@@ -226,5 +226,5 @@
   <text x="30" y="1086" class="t" text-anchor="start">•  The V0.2 boards have been made but not yet assembled; V0.1 of the main board was built and bench-tested.</text>
   <text x="30" y="1108" class="t" text-anchor="start">•  There is no input fuse or reverse-polarity protection yet; both are planned for the next main board revision.</text>
   <text x="30" y="1130" class="t" text-anchor="start">•  USB-C connects only the CP2102 for flashing; it does not power the board. The CAN expansion connector&#x27;s fourth pin is a spare.</text>
-  <text x="30" y="1152" class="t" text-anchor="start">•  The green LED&#x27;s target is 540 nm, set by the reagent chemistry; the part in the current BOM (OSRAM LT Q39G) is 530 nm and will be replaced.</text>
+  <text x="30" y="1152" class="t" text-anchor="start">•  Green LED: V0.2 carries the OSRAM LT Q39G; the next LED array uses the LT Q99G.01, binned to wavelength group 5 (535–540 nm dominant).</text>
 </svg>

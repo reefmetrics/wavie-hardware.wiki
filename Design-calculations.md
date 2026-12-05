@@ -46,7 +46,7 @@ The printed cell in the V0.2 design release (`wavie-cuvette.stl`) has a **10.5 m
 
 | LED | Part | Wavelength (datasheet) | Used for |
 |---|---|---|---|
-| Green | OSRAM LT Q39G (to be replaced) | 530 nm dominant, 525 nm peak. The design target is 540 nm, near the nitrate dye's peak | Visible colour changes, nitrate |
+| Green | OSRAM LT Q99G.01, wavelength group 5 (next LED array; V0.2 carries the LT Q39G) | 535–540 nm dominant, about 525–530 nm peak, 34 nm bandwidth. The nitrate dye absorbs most strongly near 540 nm; this part keeps about 93 % of the sensitivity of an ideal 540 nm LED, and calibration accounts for the rest | Visible colour changes, nitrate |
 | Orange-red | ROHM SML-D14U2WT86A | 615 nm | Visible colour changes |
 | Near infrared | SunLED XZTHI53W | 880 nm peak | Colours that absorb beyond the visible |
 
