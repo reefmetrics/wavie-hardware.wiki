@@ -10,3 +10,5 @@ Two devices are in development. Neither has a confirmed release date or price.
 |---|---|
 | [Wavie Power](Wavie-Power) | A switched power strip with eight outlets, for the equipment around the tank |
 | [Wavie Dose](Wavie-Dose) | A dosing pump that corrects the tank using Wavie's test results |
+
+A second Wavie can also sit on the bus. Set up with a different reagent set, it could run tests the first unit does not, such as silicate or potassium; see [Possible future tests](Possible-future-tests). None of these sets is designed yet.
