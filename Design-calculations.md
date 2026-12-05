@@ -52,6 +52,41 @@ The printed cell in the V0.2 design release (`wavie-cuvette.stl`) has a **10.5 m
 
 The OSRAM part is marked "not for new design" by its maker, so it will be replaced with a current part of the same colour in a later revision of the LED array.
 
+### Green LED replacement: fit and drive check
+
+The LT Q99G.01 was checked against the V0.2 LED array design and the manufacturer datasheets: OSRAM LT Q99G.01 version 1.4 (4 December 2026), OSRAM LT Q39G version 1.10, and Awinic AW9523B version 1.1.1. This is a paper check; nothing has been built.
+
+| Check | LT Q39G (V0.2) | LT Q99G.01 | V0.2 LED array | Result |
+|---|---|---|---|---|
+| Recommended solder pads | 0.8 × 0.8 mm, 0.7 mm gap | 0.8 × 0.8 mm, 0.7 mm gap | 0.80 × 0.80 mm pads, 0.70 mm gap (footprint LED0603) | Same land pattern |
+| Package | 0603 | 1.6 × 0.8 × 0.65 mm | 0603 | Same size |
+| Polarity | As fitted on V0.2 | Cathode marked on the package | Pad 1 is the cathode, to the driver | Fits the same way round |
+| Forward voltage | 2.60–3.10 V at 5 mA | 2.60–3.10 V at 5 mA; about 3.2 V typical at 20 mA | | Same at 5 mA |
+| Maximum forward current | 15 mA | 20 mA | | See below |
+
+**Fit.** The LT Q99G.01 is a drop-in part for the V0.2 LED array: same pads, same size, same polarity. No board change is needed to fit it.
+
+**Supply headroom.** The green LED runs from the LED array's 5 V rail through a 22 Ω resistor (R2) into one AW9523B constant-current output. The AW9523B needs about 80 mV across its output at 20 mA. At 20 mA, with the forward voltage taken 0.2 V above typical:
+
+5.0 V − (0.020 A × 22 Ω) − 3.4 V = 1.16 V across the driver
+
+That is more than ten times what the driver needs, so the current stays regulated at any setting the LED allows.
+
+**Drive current limit.** The AW9523B's full-scale current is 37 mA by default. That is above the maximum of either green LED: 15 mA for the LT Q39G and 20 mA for the LT Q99G.01. The resistor does not limit it, because the headroom above is large enough for 37 mA to flow. The firmware must therefore:
+
+- set the driver's current range to half scale (GCR register 0x11, ISEL = 10, 0–18.5 mA) before it switches any output to LED mode;
+- on V0.2, with the LT Q39G fitted, keep the green setting at 206 of 255 or below (about 15 mA).
+
+The AW9523B starts in GPIO mode, so nothing is overdriven at power-up; the risk only arises once the firmware enables LED mode.
+
+**Wavelength at the drive current.** OSRAM bins the dominant wavelength at 5 mA. The LT Q99G.01 shifts by about +3 nm at 10 mA and +5 nm at 20 mA. Per-unit calibration is done at the drive current actually used, so the shift is absorbed.
+
+**For the next LED array revision:**
+
+- Change the part to LT Q99G.01-R2T1-25-1 (LCSC C26633040), ordered in wavelength group 5 if a group 5-only supply can be found.
+- Change the silkscreen "540" beside the LED to "GRN". The fabricated V0.2 boards keep "540", which refers to the nitrate dye, not to the LED.
+- Change the schematic name "540 nm" to "Green".
+
 ### Sensor resolution
 
 Absorbance is A = −log₁₀(I / I₀). A change of one count in I changes A by 0.434 ÷ I.
@@ -119,7 +154,7 @@ These run from the TPS54360 buck converter, which is rated for 3.5 A.
 | ESP32-S3 with Wi-Fi, through the AMS1117 | About 0.1 A on average, 0.35 A peaks | 0.5 W average, 1.75 W peak |
 | Three ADM3260 isolators | 6.8 mA each with no load, 104 mA at most each at full isolated load; the probe circuits draw only a few mA | ≈ 0.2 W in all, 1.6 W at most |
 | Salinity circuit (CD4060, LM2660, TL074) | A few tens of mA | ≈ 0.1 W |
-| Photometer LED and light sensor | One LED on at a time, about 20 mA | ≈ 0.1 W |
+| Photometer LED and light sensor | One LED on at a time, 15 mA at most (the limit of the V0.2 green LED) | ≈ 0.1 W |
 | RGB ring | 33 LEDs × 3 channels × about 12–16 mA at full white | up to 6–8 W; firmware will cap brightness |
 | Stirrer motor | Small fan motor, part not final | ≈ 0.5 W while stirring |
 

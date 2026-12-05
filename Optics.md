@@ -10,7 +10,7 @@ A clear cell, the cuvette, sits between two small boards. On one side is the LED
 
 | Part | Detail |
 |---|---|
-| LEDs | Green, 615 nm (orange-red) and 880 nm (near infrared). The green LED is chosen for the nitrate dye, which absorbs most strongly near 540 nm. From the next LED array it is the OSRAM LT Q99G.01 in wavelength group 5: 535–540 nm dominant, with its peak at about 525–530 nm. The V0.2 LED array carries the OSRAM LT Q39G, which is no longer recommended for new designs |
+| LEDs | Green, 615 nm (orange-red) and 880 nm (near infrared). The green LED is chosen for the nitrate dye, which absorbs most strongly near 540 nm. From the next LED array it is the OSRAM LT Q99G.01 in wavelength group 5: 535–540 nm dominant, with its peak at about 525–530 nm. The V0.2 LED array carries the OSRAM LT Q39G, which is no longer recommended for new designs. The replacement fits the V0.2 board without changes ([fit and drive check](Design-calculations#green-led-replacement-fit-and-drive-check)) |
 | LED driver | AW9523B constant-current driver, with 8-bit brightness control for each LED |
 | Light sensor | TSL2591, with two channels: visible plus infrared, and infrared only |
 | Cell | Up to 3.5 mL |
